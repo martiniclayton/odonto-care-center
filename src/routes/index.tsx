@@ -175,11 +175,11 @@ function ImportedSectionSeuSorrisoMereceUm() {
     <section className={"relative min-h-[100svh] overflow-hidden bg-offwhite"} id="inicio">
       <img className="absolute inset-0 h-full w-full object-cover" src={heroPosterAsset.url} alt="Mulher tocando suavemente a própria mandíbula em fundo bege" width="1280" height="720" />
       <video className="absolute inset-0 h-full w-full object-cover" src={heroVideoAsset.url} poster={heroPosterAsset.url} autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
-      <div className={"absolute inset-0 bg-ink/25"} />
-      <div className={"absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/30 to-ink/20"} />
-      <div className={"absolute inset-0 bg-gradient-to-r from-ink/60 via-ink/20 to-transparent"} />
+      <div className={"absolute inset-0 bg-ink/35 sm:bg-ink/25"} />
+      <div className={"absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/55 to-ink/35 sm:from-ink/80 sm:via-ink/30 sm:to-ink/20"} />
+      <div className={"absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/30 to-transparent sm:from-ink/60 sm:via-ink/20 sm:to-transparent"} />
       <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-6 pb-24 md:px-10 md:pb-32">
-        <div className="max-w-2xl">
+        <div className="max-w-2xl [text-shadow:0_1px_18px_rgba(0,0,0,0.45)]">
           <p className={"eyebrow text-background/80"}>Estética facial · Fortaleza</p>
           <h1 className={"mt-7 max-w-[24ch] text-[2.1rem] font-medium leading-[1.15] tracking-[-0.03em] text-background sm:text-[2.6rem] md:text-[3.2rem]"}>Rejuvenescimento e saúde da pele, com avaliação individualizada</h1>
           <p className={"mt-7 max-w-lg text-[0.95rem] leading-relaxed text-background/80"}>
