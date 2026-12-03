@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the homepage hero video and poster in `public/media` and reference same-origin paths so exported and externally hosted deployments do not depend on Lovable's asset proxy; keep the video audio-free and optimized for progressive playback.
