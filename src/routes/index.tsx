@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
-import heroVideoAsset from "../assets/hero-video.mp4.asset.json";
-import heroPosterAsset from "../assets/hero-poster.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => {
@@ -173,8 +171,8 @@ const WHATSAPP_URL =
 function ImportedSectionSeuSorrisoMereceUm() {
   return (
     <section className={"relative min-h-[100svh] overflow-hidden bg-offwhite"} id="inicio">
-      <img className="absolute inset-0 h-full w-full object-cover" src={heroPosterAsset.url} alt="Mulher tocando suavemente a própria mandíbula em fundo bege" width="1280" height="720" />
-      <video className="absolute inset-0 h-full w-full object-cover" src={heroVideoAsset.url} poster={heroPosterAsset.url} autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
+      <img className="absolute inset-0 h-full w-full object-cover" src="/media/clinica-cynthia-chayn-hero.jpg" alt="Mulher tocando suavemente a própria mandíbula em fundo bege" width="1280" height="720" />
+      <video className="absolute inset-0 h-full w-full object-cover" src="/media/clinica-cynthia-chayn-hero.mp4" poster="/media/clinica-cynthia-chayn-hero.jpg" autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
       <div className={"absolute inset-0 bg-ink/35 sm:bg-ink/25"} />
       <div className={"absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/55 to-ink/35 sm:from-ink/80 sm:via-ink/30 sm:to-ink/20"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/30 to-transparent sm:from-ink/60 sm:via-ink/20 sm:to-transparent"} />
