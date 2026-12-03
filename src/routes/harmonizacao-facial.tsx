@@ -388,8 +388,66 @@ function ImportedSectionMaisDoQueUm() {
 }
 
 function ImportedSectionPerguntasFrequentes() {
+  const [openItem, setOpenItem] = useState<string | null>(null);
+  const faqItems = [
+  {
+    "id": "radix-_R_d6aq_",
+    "contentId": "radix-_R_4d6aq_",
+    "question": "Vou ficar com o rosto artificial?",
+    "answer": "Não. Todo o planejamento é feito para preservar seus traços. O objetivo é realçar e equilibrar, nunca transformar — se um procedimento não respeitar a sua naturalidade, ele simplesmente não é indicado."
+  },
+  {
+    "id": "radix-_R_l6aq_",
+    "contentId": "radix-_R_4l6aq_",
+    "question": "A toxina botulínica deixa a expressão travada?",
+    "answer": "Não, quando bem aplicada. Trabalhamos com doses individualizadas para suavizar as linhas de expressão mantendo os movimentos naturais do seu rosto."
+  },
+  {
+    "id": "radix-_R_t6aq_",
+    "contentId": "radix-_R_4t6aq_",
+    "question": "Quanto tempo dura o resultado?",
+    "answer": "Depende do procedimento e do seu organismo. Em média, a toxina botulínica dura de 4 a 6 meses, preenchimentos de 9 a 18 meses e bioestimuladores podem ter efeito ainda mais prolongado."
+  },
+  {
+    "id": "radix-_R_156aq_",
+    "contentId": "radix-_R_556aq_",
+    "question": "Dói?",
+    "answer": "O desconforto é mínimo. Utilizamos anestésicos tópicos e técnicas cuidadosas para garantir conforto durante todo o atendimento."
+  },
+  {
+    "id": "radix-_R_1d6aq_",
+    "contentId": "radix-_R_5d6aq_",
+    "question": "Existe uma idade ideal para começar?",
+    "answer": "Não existe idade certa — existe indicação certa. Alguns pacientes buscam prevenção mais cedo, outros correção de sinais já presentes. A avaliação individual define o momento ideal."
+  },
+  {
+    "id": "radix-_R_1l6aq_",
+    "contentId": "radix-_R_5l6aq_",
+    "question": "Posso fazer apenas a toxina botulínica?",
+    "answer": "Sim. O plano é sempre individual: se apenas um procedimento atende à sua necessidade, é exatamente isso que será indicado."
+  },
+  {
+    "id": "radix-_R_1t6aq_",
+    "contentId": "radix-_R_5t6aq_",
+    "question": "Como sei qual tratamento é o certo para mim?",
+    "answer": "Na avaliação. Escutamos suas expectativas, analisamos sua anatomia facial e apresentamos apenas o que faz sentido para o seu rosto — com clareza sobre o que esperar."
+  },
+  {
+    "id": "radix-_R_256aq_",
+    "contentId": "radix-_R_656aq_",
+    "question": "Em quanto tempo vejo o resultado?",
+    "answer": "Preenchimentos e rinomodelação mostram resultado imediato; a toxina botulínica se revela entre 3 e 15 dias; bioestimuladores e fios evoluem de forma progressiva ao longo das semanas."
+  },
+  {
+    "id": "radix-_R_2d6aq_",
+    "contentId": "radix-_R_6d6aq_",
+    "question": "Como é a recuperação?",
+    "answer": "Na maioria dos casos você retoma a rotina no mesmo dia. Pequenos inchaços ou hematomas podem ocorrer e regridem rapidamente, seguindo as orientações pós-procedimento."
+  }
+];
+
   return (
-    <section className={"\x62g-offwhite py-24 md:py-32"}>
+    <section className="\x62g-offwhite py-24 md:py-32">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="reveal md:col-span-4" style={{ transitionDelay: "0ms" }} data-visible="true">
@@ -398,60 +456,19 @@ function ImportedSectionPerguntasFrequentes() {
           </div>
           <div className={"reveal md:col-span-7 \x6dd:\x63ol-start-6"} style={{ transitionDelay: "80ms" }} data-visible="true">
             <div className={"\x62order-t \x62order-border"}>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_d6aq_">Vou ficar com o rosto artificial?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_4d6aq_" hidden role="region" aria-labelledby="radix-_R_d6aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_l6aq_">A toxina botulínica deixa a expressão travada?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_4l6aq_" hidden role="region" aria-labelledby="radix-_R_l6aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_t6aq_">Quanto tempo dura o resultado?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_4t6aq_" hidden role="region" aria-labelledby="radix-_R_t6aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_156aq_">Dói?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_556aq_" hidden role="region" aria-labelledby="radix-_R_156aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_1d6aq_">Existe uma idade ideal para começar?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_5d6aq_" hidden role="region" aria-labelledby="radix-_R_1d6aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_1l6aq_">Posso fazer apenas a toxina botulínica?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_5l6aq_" hidden role="region" aria-labelledby="radix-_R_1l6aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_1t6aq_">Como sei qual tratamento é o certo para mim?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_5t6aq_" hidden role="region" aria-labelledby="radix-_R_1t6aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_256aq_">Em quanto tempo vejo o resultado?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_656aq_" hidden role="region" aria-labelledby="radix-_R_256aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_2d6aq_">Como é a recuperação?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_6d6aq_" hidden role="region" aria-labelledby="radix-_R_2d6aq_" />
-              </div>
+              {faqItems.map((item) => {
+                const isOpen = openItem === item.id;
+                return (
+                  <div key={item.id} className={"\x62order-b \x62order-border"} data-state={isOpen ? "open" : "closed"}>
+                    <h3 className="flex" data-state={isOpen ? "open" : "closed"}>
+                      <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded={isOpen} aria-controls={item.contentId} data-state={isOpen ? "open" : "closed"} id={item.id} onClick={() => setOpenItem(isOpen ? null : item.id)}>{item.question}<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
+                    </h3>
+                    <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state={isOpen ? "open" : "closed"} id={item.contentId} hidden={!isOpen} role="region" aria-labelledby={item.id}>
+                      <div className="pt-0 pb-6 text-sm leading-relaxed text-muted-foreground">{item.answer}</div>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>

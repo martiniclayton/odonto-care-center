@@ -385,6 +385,46 @@ function ImportedSectionUmCuidadoAcolhedorEm() {
 }
 
 function ImportedSectionDVidasFrequentesSobre() {
+  const [openItem, setOpenItem] = useState<string | null>(null);
+  const faqItems = [
+  {
+    "id": "radix-_R_d2aq_",
+    "contentId": "radix-_R_2d2aq_",
+    "question": "O clareamento enfraquece os dentes?",
+    "answer": "Não. Quando indicado e acompanhado por um profissional, o clareamento é seguro e não enfraquece a estrutura dental. Avaliamos a saúde dos dentes antes de iniciar."
+  },
+  {
+    "id": "radix-_R_l2aq_",
+    "contentId": "radix-_R_2l2aq_",
+    "question": "O clareamento causa sensibilidade?",
+    "answer": "Alguns pacientes podem sentir sensibilidade temporária durante o tratamento. Ajustamos o protocolo e indicamos cuidados para tornar o processo mais confortável."
+  },
+  {
+    "id": "radix-_R_t2aq_",
+    "contentId": "radix-_R_2t2aq_",
+    "question": "Quanto tempo dura uma restauração em resina?",
+    "answer": "Depende dos hábitos, da higiene e das consultas de manutenção. Com bons cuidados, uma restauração bem executada pode durar muitos anos."
+  },
+  {
+    "id": "radix-_R_152aq_",
+    "contentId": "radix-_R_352aq_",
+    "question": "Facetas em resina desgastam os dentes?",
+    "answer": "Na maioria dos casos o desgaste é mínimo ou inexistente. Priorizamos abordagens conservadoras que preservam o máximo da estrutura natural."
+  },
+  {
+    "id": "radix-_R_1d2aq_",
+    "contentId": "radix-_R_3d2aq_",
+    "question": "Todas as manchas saem com clareamento?",
+    "answer": "Nem sempre. Algumas manchas respondem melhor a restaurações ou facetas. Na avaliação identificamos a origem da mancha e o caminho mais indicado."
+  },
+  {
+    "id": "radix-_R_1l2aq_",
+    "contentId": "radix-_R_3l2aq_",
+    "question": "Como saber qual tratamento é indicado para mim?",
+    "answer": "Somente uma avaliação clínica permite definir o tratamento ideal. Analisamos seus dentes, seus objetivos e indicamos apenas o que faz sentido para o seu caso."
+  }
+];
+
   return (
     <section className="bg-background py-24 md:py-32">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
@@ -395,42 +435,19 @@ function ImportedSectionDVidasFrequentesSobre() {
           </div>
           <div className={"reveal md:col-span-7 \x6dd:\x63ol-start-6"} style={{ transitionDelay: "80ms" }} data-visible="true">
             <div className={"\x62order-t \x62order-border"}>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_d2aq_">O clareamento enfraquece os dentes?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_2d2aq_" hidden role="region" aria-labelledby="radix-_R_d2aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_l2aq_">O clareamento causa sensibilidade?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_2l2aq_" hidden role="region" aria-labelledby="radix-_R_l2aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_t2aq_">Quanto tempo dura uma restauração em resina?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_2t2aq_" hidden role="region" aria-labelledby="radix-_R_t2aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_152aq_">Facetas em resina desgastam os dentes?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_352aq_" hidden role="region" aria-labelledby="radix-_R_152aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_1d2aq_">Todas as manchas saem com clareamento?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_3d2aq_" hidden role="region" aria-labelledby="radix-_R_1d2aq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_1l2aq_">Como saber qual tratamento é indicado para mim?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_3l2aq_" hidden role="region" aria-labelledby="radix-_R_1l2aq_" />
-              </div>
+              {faqItems.map((item) => {
+                const isOpen = openItem === item.id;
+                return (
+                  <div key={item.id} className={"\x62order-b \x62order-border"} data-state={isOpen ? "open" : "closed"}>
+                    <h3 className="flex" data-state={isOpen ? "open" : "closed"}>
+                      <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded={isOpen} aria-controls={item.contentId} data-state={isOpen ? "open" : "closed"} id={item.id} onClick={() => setOpenItem(isOpen ? null : item.id)}>{item.question}<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
+                    </h3>
+                    <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state={isOpen ? "open" : "closed"} id={item.contentId} hidden={!isOpen} role="region" aria-labelledby={item.id}>
+                      <div className="pt-0 pb-6 text-sm leading-relaxed text-muted-foreground">{item.answer}</div>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>

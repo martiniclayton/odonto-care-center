@@ -354,8 +354,48 @@ function ImportedSectionTransformaEsConstruDas() {
 }
 
 function ImportedSectionPerguntasFrequentes() {
+  const [openItem, setOpenItem] = useState<string | null>(null);
+  const faqItems = [
+  {
+    "id": "radix-_R_cuaq_",
+    "contentId": "radix-_R_2cuaq_",
+    "question": "O aparelho dói?",
+    "answer": "Nos primeiros dias após a instalação e depois de alguns ajustes é normal sentir sensibilidade leve. É passageiro, e orientamos exatamente como tornar esse período mais confortável."
+  },
+  {
+    "id": "radix-_R_kuaq_",
+    "contentId": "radix-_R_2kuaq_",
+    "question": "Quanto tempo dura o tratamento?",
+    "answer": "Depende da complexidade do caso, normalmente entre 12 e 30 meses. O tempo estimado é apresentado já no planejamento, com clareza."
+  },
+  {
+    "id": "radix-_R_suaq_",
+    "contentId": "radix-_R_2suaq_",
+    "question": "Adulto pode usar aparelho?",
+    "answer": "Sim. Não existe idade limite para ortodontia — o que importa é a saúde dos dentes e da gengiva. Atendemos muitos pacientes adultos, inclusive com alinhadores transparentes."
+  },
+  {
+    "id": "radix-_R_14uaq_",
+    "contentId": "radix-_R_34uaq_",
+    "question": "Vou precisar extrair dentes?",
+    "answer": "Somente quando é realmente necessário para criar espaço e equilibrar a mordida. A decisão nasce do diagnóstico, nunca de um protocolo padrão."
+  },
+  {
+    "id": "radix-_R_1cuaq_",
+    "contentId": "radix-_R_3cuaq_",
+    "question": "O tratamento pode ser parcelado?",
+    "answer": "Sim. Apresentamos as condições de pagamento e o valor das manutenções de forma transparente na avaliação, sem surpresas."
+  },
+  {
+    "id": "radix-_R_1kuaq_",
+    "contentId": "radix-_R_3kuaq_",
+    "question": "Preciso usar contenção depois?",
+    "answer": "Sim. A contenção é a etapa que garante a estabilidade do resultado conquistado e evita que os dentes voltem à posição anterior."
+  }
+];
+
   return (
-    <section className={"\x62g-offwhite py-24 md:py-32"}>
+    <section className="\x62g-offwhite py-24 md:py-32">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="reveal md:col-span-4" style={{ transitionDelay: "0ms" }} data-visible="true">
@@ -364,42 +404,19 @@ function ImportedSectionPerguntasFrequentes() {
           </div>
           <div className={"reveal md:col-span-7 \x6dd:\x63ol-start-6"} style={{ transitionDelay: "80ms" }} data-visible="true">
             <div className={"\x62order-t \x62order-border"}>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_cuaq_">O aparelho dói?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_2cuaq_" hidden role="region" aria-labelledby="radix-_R_cuaq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_kuaq_">Quanto tempo dura o tratamento?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_2kuaq_" hidden role="region" aria-labelledby="radix-_R_kuaq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_suaq_">Adulto pode usar aparelho?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_2suaq_" hidden role="region" aria-labelledby="radix-_R_suaq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_14uaq_">Vou precisar extrair dentes?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_34uaq_" hidden role="region" aria-labelledby="radix-_R_14uaq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_1cuaq_">O tratamento pode ser parcelado?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_3cuaq_" hidden role="region" aria-labelledby="radix-_R_1cuaq_" />
-              </div>
-              <div className={"\x62order-b \x62order-border"} data-state="closed">
-                <h3 className="flex" data-state="closed">
-                  <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded="false" data-state="closed" id="radix-_R_1kuaq_">Preciso usar contenção depois?<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-                </h3>
-                <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state="closed" id="radix-_R_3kuaq_" hidden role="region" aria-labelledby="radix-_R_1kuaq_" />
-              </div>
+              {faqItems.map((item) => {
+                const isOpen = openItem === item.id;
+                return (
+                  <div key={item.id} className={"\x62order-b \x62order-border"} data-state={isOpen ? "open" : "closed"}>
+                    <h3 className="flex" data-state={isOpen ? "open" : "closed"}>
+                      <button className={"flex flex-1 items-center justify-between cursor-pointer transition-all [&[\x64ata-state=\x6fpen]>\x73vg]:\x72otate-180 py-6 text-left text-[0.95rem] font-medium tracking-tight text-ink \x68over:\x6eo-underline"} type="button" aria-expanded={isOpen} aria-controls={item.contentId} data-state={isOpen ? "open" : "closed"} id={item.id} onClick={() => setOpenItem(isOpen ? null : item.id)}>{item.question}<svg className="h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
+                    </h3>
+                    <div className={"overflow-hidden text-sm \x64ata-[\x73tate=\x63losed]:\x61nimate-accordion-up \x64ata-[\x73tate=\x6fpen]:\x61nimate-accordion-down"} style={{ "--radix-accordion-content-height": "var(--radix-collapsible-content-height)", "--radix-accordion-content-width": "var(--radix-collapsible-content-width)" } as CSSProperties} data-state={isOpen ? "open" : "closed"} id={item.contentId} hidden={!isOpen} role="region" aria-labelledby={item.id}>
+                      <div className="pt-0 pb-6 text-sm leading-relaxed text-muted-foreground">{item.answer}</div>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
