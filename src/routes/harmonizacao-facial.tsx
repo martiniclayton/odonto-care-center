@@ -3,7 +3,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/harmonizacao-facial.css?raw";
 
 export const Route = createFileRoute("/harmonizacao-facial")({
-  head: () => ({ meta: [{ title: "Harmonização Facial em São Paulo | NC Odontologia" }] }),
+  head: () => {
+    const title = "Harmonização Facial em São Paulo | NC Odontologia";
+    const description = "Harmonização facial em São Paulo com planejamento individual e resultados naturais na NC Odontologia.";
+    return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
+  },
   staticData: { importedDocument: { html: { "className": "\x73croll-smooth", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });

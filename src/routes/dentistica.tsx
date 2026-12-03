@@ -3,7 +3,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/dentistica.css?raw";
 
 export const Route = createFileRoute("/dentistica")({
-  head: () => ({ meta: [{ title: "Dentística em São Paulo | Clareamento e Facetas — NC Odontologia" }] }),
+  head: () => {
+    const title = "Dentística em São Paulo | Clareamento e Facetas — NC Odontologia";
+    const description = "Dentística em São Paulo: clareamento, restaurações e facetas com cuidado personalizado na NC Odontologia.";
+    return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
+  },
   staticData: { importedDocument: { html: { "className": "\x73croll-smooth", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });

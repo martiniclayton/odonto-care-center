@@ -3,7 +3,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "NC Odontologia | Clínica odontológica em Cidade Dutra, SP" }] }),
+  head: () => {
+    const title = "NC Odontologia | Clínica odontológica em Cidade Dutra, SP";
+    const description = "Clínica odontológica na Cidade Dutra, São Paulo, com atendimento humanizado, tecnologia e tratamentos personalizados.";
+    return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
+  },
   staticData: { importedDocument: { html: { "className": "\x73croll-smooth", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });

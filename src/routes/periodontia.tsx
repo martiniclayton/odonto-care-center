@@ -3,7 +3,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/periodontia.css?raw";
 
 export const Route = createFileRoute("/periodontia")({
-  head: () => ({ meta: [{ title: "Periodontia em São Paulo | Tratamento de Gengiva — NC Odontologia" }] }),
+  head: () => {
+    const title = "Periodontia em São Paulo | Tratamento de Gengiva — NC Odontologia";
+    const description = "Periodontia em São Paulo para prevenir e tratar doenças da gengiva com acompanhamento personalizado.";
+    return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
+  },
   staticData: { importedDocument: { html: { "className": "\x73croll-smooth", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });

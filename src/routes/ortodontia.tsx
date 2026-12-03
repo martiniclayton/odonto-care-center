@@ -3,7 +3,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/ortodontia.css?raw";
 
 export const Route = createFileRoute("/ortodontia")({
-  head: () => ({ meta: [{ title: "Ortodontia em São Paulo | Aparelhos e Alinhadores — NC Odontologia" }] }),
+  head: () => {
+    const title = "Ortodontia em São Paulo | Aparelhos e Alinhadores — NC Odontologia";
+    const description = "Ortodontia em São Paulo com aparelhos, alinhadores e planejamento personalizado na NC Odontologia.";
+    return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
+  },
   staticData: { importedDocument: { html: { "className": "\x73croll-smooth", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });
