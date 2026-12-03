@@ -88,8 +88,34 @@ function Index() {
 }
 
 function ImportedHeader() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const openButtonRef = useRef<HTMLButtonElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButtonRef.current?.focus();
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setMenuOpen(false);
+      requestAnimationFrame(() => openButtonRef.current?.focus());
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [menuOpen]);
+
+  const closeMenu = () => {
+    setMenuOpen(false);
+    requestAnimationFrame(() => openButtonRef.current?.focus());
+  };
+
   return (
-    <header className={"fixed \x69nset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 bg-transparent"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"border-b\",\"border-border/50\",\"bg-background/70\",\"shadow-[0_1px_20px_rgb(0_0_0/0.04)]\",\"backdrop-blur-2xl\"],\"removed\":[\"bg-transparent\"],\"threshold\":648},\"mobile\":{\"added\":[\"border-b\",\"border-border/50\",\"bg-background/70\",\"shadow-[0_1px_20px_rgb(0_0_0/0.04)]\",\"backdrop-blur-2xl\"],\"removed\":[\"bg-transparent\"],\"threshold\":633}}"}>
+    <header className={"fixed \x69nset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 bg-transparent"} data-import-menu-open={menuOpen ? "true" : "false"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"border-b\",\"border-border/50\",\"bg-background/70\",\"shadow-[0_1px_20px_rgb(0_0_0/0.04)]\",\"backdrop-blur-2xl\"],\"removed\":[\"bg-transparent\"],\"threshold\":648},\"mobile\":{\"added\":[\"border-b\",\"border-border/50\",\"bg-background/70\",\"shadow-[0_1px_20px_rgb(0_0_0/0.04)]\",\"backdrop-blur-2xl\"],\"removed\":[\"bg-transparent\"],\"threshold\":633}}"}>
       <div className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-6 md:px-10">
         <a className="flex items-baseline gap-2 transition-colors duration-500 text-background" data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":633}}"} href="#inicio">
           <span className="font-display text-[1.35rem] font-medium leading-none tracking-[-0.01em]">NC</span>
@@ -102,7 +128,7 @@ function ImportedHeader() {
           <a className={"relative text-[0.82rem] tracking-[0.01em] transition-colors duration-300 \x74ext-background/\x380 hover:text-background"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-muted-foreground\",\"hover:text-lilac\"],\"removed\":[\"text-background/80\",\"hover:text-background\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-muted-foreground\",\"hover:text-lilac\"],\"removed\":[\"text-background/80\",\"hover:text-background\"],\"threshold\":633}}"} href="#contato">Localização</a>
           <a className={"rounded-lg \x62order px-5 py-2.5 text-[0.8rem] tracking-[0.01em] transition-all duration-400 glass-light text-background"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"border-lilac/40\",\"bg-lilac-wash\",\"text-accent-foreground\",\"hover:bg-lilac\",\"hover:text-primary-foreground\"],\"removed\":[\"glass-light\",\"text-background\"],\"threshold\":648},\"mobile\":{\"added\":[\"border-lilac/40\",\"bg-lilac-wash\",\"text-accent-foreground\",\"hover:bg-lilac\",\"hover:text-primary-foreground\"],\"removed\":[\"glass-light\",\"text-background\"],\"threshold\":633}}"} href="#contato">Agendar consulta</a>
         </nav>
-        <button className={"\x6cg:\x68idden transition-colors duration-500 text-background"} aria-label="Abrir menu" data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":633}}"}>
+        <button ref={openButtonRef} className={"\x6cg:\x68idden transition-colors duration-500 text-background"} aria-label="Abrir menu" aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(true)} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":633}}"}>
           <svg className="size-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M4 5h16" />
             <path d="M4 12h16" />
@@ -110,10 +136,10 @@ function ImportedHeader() {
           </svg>
         </button>
       </div>
-      <div className={"fixed inset-0 z-50 \x62g-background/\x395 \x62ackdrop-blur-xl transition-opacity duration-400 \x6cg:\x68idden pointer-events-none opacity-0"}>
+      <div id="mobile-navigation" role="dialog" aria-modal="true" aria-label="Menu de navegação" aria-hidden={!menuOpen} inert={!menuOpen} className={`fixed inset-0 z-50 \x62g-background/\x395 \x62ackdrop-blur-xl transition-opacity duration-400 \x6cg:\x68idden ${menuOpen ? "opacity-100" : "pointer-events-none opacity-0"}`}>
         <div className="flex h-20 items-center justify-between px-6">
           <span className="font-display text-[1.35rem] font-medium tracking-tight text-ink">NC Odontologia</span>
-          <button className="text-ink" aria-label="Fechar menu">
+          <button ref={closeButtonRef} className="text-ink" aria-label="Fechar menu" onClick={closeMenu}>
             <svg className="size-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M18 6 6 18" />
               <path d="m6 6 12 12" />
@@ -121,11 +147,11 @@ function ImportedHeader() {
           </button>
         </div>
         <nav className="flex flex-col px-6 pt-6">
-          <a className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#clinica">A clínica</a>
-          <a className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#tratamentos">Serviços</a>
-          <a className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#depoimentos">Pacientes</a>
-          <a className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#contato">Localização</a>
-          <a className={"mt-8 rounded-lg \x62order \x62order-lilac/\x340 \x62g-lilac-wash px-6 py-4 text-center text-[0.85rem] text-accent-foreground"} href="#contato">Agendar consulta</a>
+          <a onClick={closeMenu} className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#clinica">A clínica</a>
+          <a onClick={closeMenu} className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#tratamentos">Serviços</a>
+          <a onClick={closeMenu} className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#depoimentos">Pacientes</a>
+          <a onClick={closeMenu} className={"\x62order-b \x62order-border py-5 font-display text-xl font-medium tracking-tight text-ink"} href="#contato">Localização</a>
+          <a onClick={closeMenu} className={"mt-8 rounded-lg \x62order \x62order-lilac/\x340 \x62g-lilac-wash px-6 py-4 text-center text-[0.85rem] text-accent-foreground"} href="#contato">Agendar consulta</a>
         </nav>
       </div>
     </header>
