@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
+import heroVideoAsset from "../assets/hero-video.mp4.asset.json";
+import heroPosterAsset from "../assets/hero-poster.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => {
@@ -162,36 +164,30 @@ function ImportedHeader() {
   );
 }
 
+const WHATSAPP_URL =
+  "https://wa.me/5585999002521?text=" +
+  encodeURIComponent(
+    "Olá! Vim pelo site e quero agendar uma avaliação na Clínica Cynthia Chayn. Pode me passar os horários disponíveis?",
+  );
+
 function ImportedSectionSeuSorrisoMereceUm() {
   return (
-    <section className={"relative min-h-[100svh] overflow-hidden \x62g-offwhite"} id="inicio">
-      <img className="absolute inset-0 h-full w-full object-cover" src="/site-assets/1a24d60c1d0aa632.jpg" alt="Sorriso natural com dentes brancos em fundo claro" width="1280" height="720" />
-      <video className="absolute inset-0 h-full w-full object-cover" src="/site-assets/b7f9c798dd8731c3.mp4" poster="/site-assets/1a24d60c1d0aa632.jpg" autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
-      <div className={"absolute inset-0 \x62g-ink/\x315"} />
-      <div className={"absolute inset-0 \x62g-gradient-to-t \x66rom-ink/\x370 \x76ia-ink/\x310 \x74o-ink/\x315"} />
+    <section className={"relative min-h-[100svh] overflow-hidden bg-offwhite"} id="inicio">
+      <img className="absolute inset-0 h-full w-full object-cover" src={heroPosterAsset.url} alt="Mulher tocando suavemente a própria mandíbula em fundo bege" width="1280" height="720" />
+      <video className="absolute inset-0 h-full w-full object-cover" src={heroVideoAsset.url} poster={heroPosterAsset.url} autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} />
+      <div className={"absolute inset-0 bg-ink/25"} />
+      <div className={"absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/30 to-ink/20"} />
+      <div className={"absolute inset-0 bg-gradient-to-r from-ink/60 via-ink/20 to-transparent"} />
       <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-6 pb-24 md:px-10 md:pb-32">
         <div className="max-w-2xl">
-          <div className={"hidden flex-wrap items-center gap-x-4 gap-y-2 \x73m:\x66lex"}>
-            <span className="flex items-center gap-4">
-              <span className={"eyebrow \x74ext-background/\x370"}>18+ anos de experiência</span>
-            </span>
-            <span className="flex items-center gap-4">
-              <span className={"h-3 w-px \x62g-background/\x330"} aria-hidden="true" />
-              <span className={"eyebrow \x74ext-background/\x370"}>20k+ pacientes atendidos</span>
-            </span>
-            <span className="flex items-center gap-4">
-              <span className={"h-3 w-px \x62g-background/\x330"} aria-hidden="true" />
-              <span className={"eyebrow \x74ext-background/\x370"}>Naturalidade &amp; confiança na odontologia</span>
-            </span>
-          </div>
-          <h1 className={"mt-7 max-w-[24ch] text-[2.1rem] font-medium leading-[1.15] tracking-[-0.03em] text-background \x73m:\x74ext-[\x32.\x36rem] \x6dd:\x74ext-[\x33.\x32rem]"}>Seu sorriso merece um cuidado que respeita quem você é.</h1>
-          <p className={"mt-7 max-w-lg text-[0.95rem] leading-relaxed \x74ext-background/\x375"}>
-            <span className={"\x73m:\x68idden"}>Atendimento humanizado, tecnologia de ponta e resultados naturais para o seu sorriso.</span>
-            <span className={"hidden \x73m:\x69nline"}>Unimos experiência, tecnologia e um atendimento verdadeiramente humanizado para oferecer tratamentos personalizados com segurança, conforto e resultados naturais.</span>
+          <p className={"eyebrow text-background/80"}>Estética facial · Fortaleza</p>
+          <h1 className={"mt-7 max-w-[24ch] text-[2.1rem] font-medium leading-[1.15] tracking-[-0.03em] text-background sm:text-[2.6rem] md:text-[3.2rem]"}>Rejuvenescimento e saúde da pele, com avaliação individualizada</h1>
+          <p className={"mt-7 max-w-lg text-[0.95rem] leading-relaxed text-background/80"}>
+            Estética facial em Fortaleza com foco em melasma, flacidez e qualidade da pele.
           </p>
           <div className="mt-12 flex flex-wrap items-center gap-8">
-            <a className="arrow-move glass-light inline-flex items-center gap-3 rounded-lg px-7 py-3.5 text-[0.8rem] tracking-[0.02em] text-background transition-colors duration-400" href="#contato">Agendar avaliação<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
-            <a className={"\x62order-b \x62order-background/\x330 pb-1 text-[0.82rem] tracking-wide \x74ext-background/\x385 transition-colors duration-300 \x68over:\x62order-background"} href="#tratamentos">Conhecer serviços</a>
+            <a className="arrow-move glass-light inline-flex items-center gap-3 rounded-lg px-7 py-3.5 text-[0.8rem] tracking-[0.02em] text-background transition-colors duration-400" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar avaliação pelo WhatsApp<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+            <a className={"border-b border-background/30 pb-1 text-[0.82rem] tracking-wide text-background/85 transition-colors duration-300 hover:border-background"} href="#tratamentos">Conhecer tratamentos</a>
           </div>
         </div>
       </div>
