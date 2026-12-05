@@ -395,10 +395,11 @@ function TreatmentsCarousel() {
     track.scrollTo({ left: target * (card.offsetWidth + 1), behavior: "smooth" });
   };
 
-  const arrow = "absolute top-1/2 z-10 hidden size-11 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background/90 text-ink shadow-soft backdrop-blur-sm transition-all duration-300 hover:border-lilac hover:text-lilac disabled:pointer-events-none disabled:opacity-0 md:flex";
+  const arrow = "treatments-arrow absolute top-1/2 z-10 size-11 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background/90 text-ink shadow-soft backdrop-blur-sm transition-all duration-300 hover:border-lilac hover:text-lilac";
 
   return (
     <div className="relative mt-20" role="region" aria-roledescription="carrossel" aria-label="Tratamentos">
+      <style>{`.treatments-arrow{display:none}.treatments-arrow:disabled{opacity:0;pointer-events:none}@media (min-width:768px){.treatments-arrow{display:flex}}`}</style>
       <button type="button" className={arrow + " -left-5"} onClick={() => goTo(active - 1)} disabled={active === 0} aria-label="Tratamento anterior">
         <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
       </button>
