@@ -336,87 +336,99 @@ function ImportedSectionNossosTratamentos() {
             <p className="text-sm leading-relaxed text-muted-foreground">Do preventivo ao estético — cuidado completo para o seu sorriso.</p>
           </div>
         </div>
-        <div className="mt-20 grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
-          <div className={"reveal group relative bg-background p-8 transition-colors duration-500 \x68over:\x62g-lilac-wash md:p-10"} style={{ transitionDelay: "0ms" }} data-visible="true">
-            <div className="flex items-start justify-between">
-              <span className="eyebrow text-muted-foreground">01</span>
-              <svg className={"size-4 text-lilac opacity-0 transition-all duration-400 \x67roup-hover:\x74ranslate-x-0.\x35 \x67roup-hover:\x2dtranslate-y-0.\x35 \x67roup-hover:\x6fpacity-100"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" />
-              </svg>
-            </div>
-            <h3 className="mt-16 text-[1.2rem] font-medium leading-snug tracking-tight">Harmonização Facial</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Procedimentos cuidadosamente planejados para realçar sua beleza natural, preservando suas características com segurança e resultados harmônicos.</p>
-            <a className={"eyebrow mt-8 inline-block \x62order-b \x62order-lilac/\x350 pb-1 text-ink transition-colors duration-300 hover:text-lilac"} href="/harmonizacao-facial">Saiba mais</a>
-          </div>
-          <div className={"reveal group relative bg-background p-8 transition-colors duration-500 \x68over:\x62g-lilac-wash md:p-10"} style={{ transitionDelay: "80ms" }} data-visible="true">
-            <div className="flex items-start justify-between">
-              <span className="eyebrow text-muted-foreground">02</span>
-              <svg className={"size-4 text-lilac opacity-0 transition-all duration-400 \x67roup-hover:\x74ranslate-x-0.\x35 \x67roup-hover:\x2dtranslate-y-0.\x35 \x67roup-hover:\x6fpacity-100"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" />
-              </svg>
-            </div>
-            <h3 className="mt-16 text-[1.2rem] font-medium leading-snug tracking-tight">Ortodontia</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Conquiste o alinhamento ideal com tratamentos ortodônticos personalizados, discretos e eficazes para o seu perfil.</p>
-            <a className={"eyebrow mt-8 inline-block \x62order-b \x62order-lilac/\x350 pb-1 text-ink transition-colors duration-300 hover:text-lilac"} href="/ortodontia">Saiba mais</a>
-          </div>
-          <div className={"reveal group relative bg-background p-8 transition-colors duration-500 \x68over:\x62g-lilac-wash md:p-10"} style={{ transitionDelay: "160ms" }} data-visible="true">
-            <div className="flex items-start justify-between">
-              <span className="eyebrow text-muted-foreground">03</span>
-              <svg className={"size-4 text-lilac opacity-0 transition-all duration-400 \x67roup-hover:\x74ranslate-x-0.\x35 \x67roup-hover:\x2dtranslate-y-0.\x35 \x67roup-hover:\x6fpacity-100"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" />
-              </svg>
-            </div>
-            <h3 className="mt-16 text-[1.2rem] font-medium leading-snug tracking-tight">Dentística</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Transforme seu sorriso com tratamentos estéticos minimamente invasivos, planejados para resultados naturais e harmoniosos que valorizam quem você é.</p>
-            <a className={"eyebrow mt-8 inline-block \x62order-b \x62order-lilac/\x350 pb-1 text-ink transition-colors duration-300 hover:text-lilac"} href="/dentistica">Saiba mais</a>
-          </div>
-          <div className="reveal relative overflow-hidden bg-background sm:col-span-2 lg:col-span-3" style={{ transitionDelay: "240ms" }} data-visible="true">
-            <img className="h-56 w-full object-cover md:h-64" src="/site-assets/e68e443c30b70526.jpg" alt="Detalhe arquitetônico claro com linha em lilás" width="1200" height="900" loading="lazy" />
-            <div className={"absolute inset-0 \x62g-lilac/\x38"} />
-            <p className="absolute bottom-6 left-6 max-w-[22ch] font-display text-lg font-medium tracking-tight text-ink md:left-10">Tecnologia e precisão em cada etapa do seu tratamento</p>
-          </div>
-          <div className={"reveal group relative bg-background p-8 transition-colors duration-500 \x68over:\x62g-lilac-wash md:p-10"} style={{ transitionDelay: "0ms" }} data-visible="true">
-            <div className="flex items-start justify-between">
-              <span className="eyebrow text-muted-foreground">04</span>
-              <svg className={"size-4 text-lilac opacity-0 transition-all duration-400 \x67roup-hover:\x74ranslate-x-0.\x35 \x67roup-hover:\x2dtranslate-y-0.\x35 \x67roup-hover:\x6fpacity-100"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" />
-              </svg>
-            </div>
-            <h3 className="mt-16 text-[1.2rem] font-medium leading-snug tracking-tight">Periodontia</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">A saúde do seu sorriso começa nas gengivas. Cuidamos das estruturas de suporte dos seus dentes para mantê-los saudáveis e estáveis.</p>
-            <a className={"eyebrow mt-8 inline-block \x62order-b \x62order-lilac/\x350 pb-1 text-ink transition-colors duration-300 hover:text-lilac"} href="/periodontia">Saiba mais</a>
-          </div>
-          <div className={"reveal group relative bg-background p-8 transition-colors duration-500 \x68over:\x62g-lilac-wash md:p-10"} style={{ transitionDelay: "80ms" }} data-visible="true">
-            <div className="flex items-start justify-between">
-              <span className="eyebrow text-muted-foreground">05</span>
-              <svg className={"size-4 text-lilac opacity-0 transition-all duration-400 \x67roup-hover:\x74ranslate-x-0.\x35 \x67roup-hover:\x2dtranslate-y-0.\x35 \x67roup-hover:\x6fpacity-100"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" />
-              </svg>
-            </div>
-            <h3 className="mt-16 text-[1.2rem] font-medium leading-snug tracking-tight">Implante Dental</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Recupere a segurança de morder, falar e sorrir com implantes de alta precisão — função e estética como as de um dente natural.</p>
-            <a className={"eyebrow mt-8 inline-block \x62order-b \x62order-lilac/\x350 pb-1 text-ink transition-colors duration-300 hover:text-lilac"} href="#contato">Saiba mais</a>
-          </div>
-          <div className={"reveal group relative bg-background p-8 transition-colors duration-500 \x68over:\x62g-lilac-wash md:p-10"} style={{ transitionDelay: "160ms" }} data-visible="true">
-            <div className="flex items-start justify-between">
-              <span className="eyebrow text-muted-foreground">06</span>
-              <svg className={"size-4 text-lilac opacity-0 transition-all duration-400 \x67roup-hover:\x74ranslate-x-0.\x35 \x67roup-hover:\x2dtranslate-y-0.\x35 \x67roup-hover:\x6fpacity-100"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" />
-              </svg>
-            </div>
-            <h3 className="mt-16 text-[1.2rem] font-medium leading-snug tracking-tight">Prótese Dental</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Devolver a função e a beleza do seu sorriso é possível com soluções protéticas planejadas para as suas necessidades.</p>
-            <a className={"eyebrow mt-8 inline-block \x62order-b \x62order-lilac/\x350 pb-1 text-ink transition-colors duration-300 hover:text-lilac"} href="#contato">Saiba mais</a>
-          </div>
-        </div>
+        <TreatmentsCarousel />
       </div>
     </section>
+  );
+}
+
+const TREATMENT_WHATSAPP_URL = "https://wa.me/5585999002521?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Cl%C3%ADnica%20Cynthia%20Chayn.%20Pode%20me%20passar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F";
+
+const treatments = [
+  { title: "Harmonização Facial", image: "harmonizacao-facial", href: "/harmonizacao-facial", description: "Procedimentos cuidadosamente planejados para realçar sua beleza natural, preservando suas características com segurança e resultados harmônicos." },
+  { title: "Luz Intensa Pulsada", image: "luz-intensa-pulsada", href: TREATMENT_WHATSAPP_URL, description: "Com essa tecnologia, podemos tratar rugas finas, rosácea, melanoses solares (manchas de sol), efélides (sardas) e olheiras, com melhora da textura da pele e redução de poros e manchas." },
+  { title: "Fios de PDO", image: "fios-pdo", href: TREATMENT_WHATSAPP_URL, description: "Fios absorvíveis que estimulam o colágeno e auxiliam na sustentação e firmeza em áreas como rosto, pescoço, papada e corpo." },
+  { title: "Ultrassom Microfocado", image: "ultrassom-microfocado", href: TREATMENT_WHATSAPP_URL, description: "Indicado para melhorar o contorno facial e corporal e tratar a flacidez, com efeito de firmeza na pele e nas linhas de expressão." },
+  { title: "Skinbooster", image: "skinbooster", href: TREATMENT_WHATSAPP_URL, description: "Hidratação profunda com ácido hialurônico sem efeito de volume, trazendo viço, elasticidade e suavização de linhas finas." },
+  { title: "Bioestimuladores de colágeno", image: "bioestimuladores", href: TREATMENT_WHATSAPP_URL, description: "Injetáveis que estimulam a produção natural de colágeno para melhorar firmeza, tônus, qualidade e viço da pele." },
+  { title: "Preenchimento", image: "preenchimento", href: TREATMENT_WHATSAPP_URL, description: "Ácido hialurônico para sustentação, reposição de volumes e realce de pontos de luz com naturalidade." },
+  { title: "Tratamentos Capilares (Laser LLLT, Intradermoterapia e MMP)", image: "tratamentos-capilares", href: TREATMENT_WHATSAPP_URL, description: "Protocolos voltados para queda de cabelo, alopecias, fortalecimento dos fios e recuperação capilar." },
+];
+
+function TreatmentsCarousel() {
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [active, setActive] = useState(0);
+  const [pages, setPages] = useState(treatments.length);
+
+  const perView = () => {
+    const track = trackRef.current;
+    const card = track?.firstElementChild as HTMLElement | null;
+    if (!track || !card) return 1;
+    return Math.max(1, Math.round(track.clientWidth / (card.offsetWidth + 1)));
+  };
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const update = () => {
+      const card = track.firstElementChild as HTMLElement | null;
+      if (!card) return;
+      const step = card.offsetWidth + 1;
+      const count = treatments.length - perView() + 1;
+      setPages(count);
+      setActive(Math.min(count - 1, Math.round(track.scrollLeft / step)));
+    };
+    update();
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      track.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
+  const goTo = (index: number) => {
+    const track = trackRef.current;
+    const card = track?.firstElementChild as HTMLElement | null;
+    if (!track || !card) return;
+    const target = Math.max(0, Math.min(pages - 1, index));
+    track.scrollTo({ left: target * (card.offsetWidth + 1), behavior: "smooth" });
+  };
+
+  const arrow = "absolute top-1/2 z-10 hidden size-11 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background/90 text-ink shadow-soft backdrop-blur-sm transition-all duration-300 hover:border-lilac hover:text-lilac disabled:pointer-events-none disabled:opacity-0 md:flex";
+
+  return (
+    <div className="relative mt-20" role="region" aria-roledescription="carrossel" aria-label="Tratamentos">
+      <button type="button" className={arrow + " -left-5"} onClick={() => goTo(active - 1)} disabled={active === 0} aria-label="Tratamento anterior">
+        <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+      </button>
+      <button type="button" className={arrow + " -right-5"} onClick={() => goTo(active + 1)} disabled={active >= pages - 1} aria-label="Próximo tratamento">
+        <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+      </button>
+      <div ref={trackRef} className="flex snap-x snap-mandatory gap-px overflow-x-auto bg-border [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        {treatments.map((t, i) => {
+          const external = t.href.startsWith("http");
+          return (
+            <article key={t.title} className="group flex w-[85%] shrink-0 snap-start flex-col bg-background transition-colors duration-500 hover:bg-lilac-wash sm:w-[calc((100%-1px)/2)] lg:w-[calc((100%-2px)/3)]" aria-label={`${i + 1} de ${treatments.length}`}>
+              <div className="aspect-[4/3] overflow-hidden">
+                <img className="size-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" src={`/media/tratamentos/${t.image}.jpg`} alt={t.title} width="960" height="720" loading="lazy" />
+              </div>
+              <div className="flex flex-1 flex-col p-8 md:p-10">
+                <span className="eyebrow text-muted-foreground">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-6 text-[1.2rem] font-medium leading-snug tracking-tight">{t.title}</h3>
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{t.description}</p>
+                <a className="eyebrow mt-8 self-start border-b border-lilac/50 pb-1 text-ink transition-colors duration-300 hover:text-lilac" href={t.href} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>Saiba mais</a>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+      <div className="mt-8 flex justify-center gap-2">
+        {Array.from({ length: pages }, (_, i) => (
+          <button key={i} type="button" onClick={() => goTo(i)} aria-label={`Ir para o slide ${i + 1}`} aria-current={i === active ? "true" : undefined} className={"h-1.5 rounded-full transition-all duration-300 " + (i === active ? "w-8 bg-lilac" : "w-1.5 bg-border hover:bg-lilac/50")} />
+        ))}
+      </div>
+    </div>
   );
 }
 
