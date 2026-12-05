@@ -21,6 +21,7 @@ function Index() {
         <ImportedHeader />
         <main>
           <ImportedSectionSeuSorrisoMereceUm />
+          <ImportedSectionConceitoAtendimento />
           <ImportedSectionOCuidadoComeA />
           <ImportedSectionOQueNosTorna />
           <ImportedSectionProfissionaisDedicadosAoSeu />
@@ -186,6 +187,60 @@ function ImportedSectionSeuSorrisoMereceUm() {
           <div className="mt-12 flex flex-wrap items-center gap-8">
             <a className="arrow-move glass-light inline-flex items-center gap-3 rounded-lg px-7 py-3.5 text-[0.8rem] tracking-[0.02em] text-background transition-colors duration-400" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar avaliação pelo WhatsApp<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
             <a className={"border-b border-background/30 pb-1 text-[0.82rem] tracking-wide text-background/85 transition-colors duration-300 hover:border-background"} href="#tratamentos">Conhecer tratamentos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ImportedSectionConceitoAtendimento() {
+  const topics = [
+    {
+      number: "01",
+      title: "Contorno e sustentação",
+      text: "Mudanças estruturais ao longo do tempo podem suavizar a definição natural do rosto e exigir um olhar estratégico.",
+    },
+    {
+      number: "02",
+      title: "Proporção e harmonia",
+      text: "Cada traço tem um papel no equilíbrio facial; respeitar a anatomia evita excessos e mantém a identidade.",
+    },
+    {
+      number: "03",
+      title: "Textura e luminosidade",
+      text: "A qualidade da pele influencia diretamente o aspecto de descanso, frescor e vitalidade no dia a dia.",
+    },
+  ];
+
+  return (
+    <section className="bg-background py-28 md:py-36" id="conceito">
+      <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-6 md:grid-cols-12 md:gap-20 md:px-10">
+        <div className="reveal md:col-span-6" style={{ transitionDelay: "0ms" }} data-visible="true">
+          <div className="relative overflow-hidden rounded-3xl">
+            <img className="aspect-[4/3] w-full object-cover transition-transform duration-[1600ms] ease-out hover:scale-[1.02]" src="/media/conceito-atendimento-antes-depois.jpg" alt="Antes e depois de procedimento estético facial em uma mulher, com iluminação suave e acabamento editorial" width="1472" height="1104" loading="lazy" />
+            <div className="pointer-events-none absolute inset-0 rounded-3xl border border-background/40" />
+          </div>
+        </div>
+        <div className="md:col-span-5 md:col-start-8">
+          <div className="reveal" style={{ transitionDelay: "0ms" }} data-visible="true">
+            <p className="eyebrow text-lilac">Conceito de atendimento</p>
+            <h2 className="mt-6 text-[1.8rem] font-medium leading-[1.18] tracking-tight md:text-[2.4rem]">O envelhecimento facial não acontece de uma vez só.</h2>
+            <p className="mt-8 max-w-lg text-sm leading-relaxed text-muted-foreground">Com o passar dos anos, a pele e as estruturas do rosto mudam em ritmos diferentes. Por isso, o foco não é apenas disfarçar um ponto isolado, e sim entender o conjunto para entregar um resultado natural e equilibrado.</p>
+          </div>
+          <div className="reveal" style={{ transitionDelay: "120ms" }} data-visible="true">
+            <ul className="mt-12 grid gap-px border-t border-border">
+              {topics.map((topic) => (
+                <li key={topic.number} className="flex items-start gap-5 border-b border-border py-5">
+                  <span className="eyebrow mt-1 shrink-0 text-lilac">{topic.number}</span>
+                  <div>
+                    <p className="text-[0.95rem] font-medium text-ink">{topic.title}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{topic.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <a className="arrow-move mt-12 inline-flex items-center gap-3 rounded-lg bg-ink px-8 py-3.5 text-[0.85rem] tracking-[0.01em] text-primary-foreground transition-colors duration-400 hover:bg-primary" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar minha avaliação<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
           </div>
         </div>
       </div>
