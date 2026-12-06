@@ -12,6 +12,8 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DentisticaRouteImport } from './routes/dentistica'
 import { Route as HarmonizacaoFacialRouteImport } from './routes/harmonizacao-facial'
+import { Route as TratamentosCorporaisRouteImport } from './routes/tratamentos-corporais'
+import { Route as TratamentosFaciaisRouteImport } from './routes/tratamentos-faciais'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +30,69 @@ const HarmonizacaoFacialRoute = HarmonizacaoFacialRouteImport.update({
   path: '/harmonizacao-facial',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TratamentosCorporaisRoute = TratamentosCorporaisRouteImport.update({
+  id: '/tratamentos-corporais',
+  path: '/tratamentos-corporais',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TratamentosFaciaisRoute = TratamentosFaciaisRouteImport.update({
+  id: '/tratamentos-faciais',
+  path: '/tratamentos-faciais',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/dentistica': typeof DentisticaRoute
   '/harmonizacao-facial': typeof HarmonizacaoFacialRoute
+  '/tratamentos-corporais': typeof TratamentosCorporaisRoute
+  '/tratamentos-faciais': typeof TratamentosFaciaisRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/dentistica': typeof DentisticaRoute
   '/harmonizacao-facial': typeof HarmonizacaoFacialRoute
+  '/tratamentos-corporais': typeof TratamentosCorporaisRoute
+  '/tratamentos-faciais': typeof TratamentosFaciaisRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/dentistica': typeof DentisticaRoute
   '/harmonizacao-facial': typeof HarmonizacaoFacialRoute
+  '/tratamentos-corporais': typeof TratamentosCorporaisRoute
+  '/tratamentos-faciais': typeof TratamentosFaciaisRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/dentistica' | '/harmonizacao-facial'
+  fullPaths:
+    | '/'
+    | '/dentistica'
+    | '/harmonizacao-facial'
+    | '/tratamentos-corporais'
+    | '/tratamentos-faciais'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/dentistica' | '/harmonizacao-facial'
-  id: '__root__' | '/' | '/dentistica' | '/harmonizacao-facial'
+  to:
+    | '/'
+    | '/dentistica'
+    | '/harmonizacao-facial'
+    | '/tratamentos-corporais'
+    | '/tratamentos-faciais'
+  id:
+    | '__root__'
+    | '/'
+    | '/dentistica'
+    | '/harmonizacao-facial'
+    | '/tratamentos-corporais'
+    | '/tratamentos-faciais'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DentisticaRoute: typeof DentisticaRoute
   HarmonizacaoFacialRoute: typeof HarmonizacaoFacialRoute
+  TratamentosCorporaisRoute: typeof TratamentosCorporaisRoute
+  TratamentosFaciaisRoute: typeof TratamentosFaciaisRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +118,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HarmonizacaoFacialRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tratamentos-corporais': {
+      id: '/tratamentos-corporais'
+      path: '/tratamentos-corporais'
+      fullPath: '/tratamentos-corporais'
+      preLoaderRoute: typeof TratamentosCorporaisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamentos-faciais': {
+      id: '/tratamentos-faciais'
+      path: '/tratamentos-faciais'
+      fullPath: '/tratamentos-faciais'
+      preLoaderRoute: typeof TratamentosFaciaisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +139,8 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DentisticaRoute: DentisticaRoute,
   HarmonizacaoFacialRoute: HarmonizacaoFacialRoute,
+  TratamentosCorporaisRoute: TratamentosCorporaisRoute,
+  TratamentosFaciaisRoute: TratamentosFaciaisRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -23,7 +23,7 @@ function Index() {
         <main>
           <ImportedSectionSeuSorrisoMereceUm />
           <ImportedSectionConceitoAtendimento />
-          <TreatmentPanels facialUrl="/harmonizacao-facial" bodyUrl="/dentistica" />
+          <TreatmentPanels facialUrl="/tratamentos-faciais" bodyUrl="/tratamentos-corporais" />
           <ImportedSectionNossosTratamentos />
           <ImportedSectionOCuidadoComeA />
           <ImportedSectionResultados />
@@ -317,7 +317,7 @@ function ImportedSectionProfissionaisDedicadosAoSeu() {
   ];
 
   return (
-    <section className="bg-background py-28 md:py-36 pb-0 md:pb-0" id="profissionais">
+    <section className="bg-background py-28 md:py-5 pb-0 md:pb-0" id="profissionais">
       <div className="mx-auto grid max-w-[1400px] items-center gap-12 px-6 md:grid-cols-12 md:gap-20 md:px-10">
         <div className="reveal group relative overflow-hidden rounded-3xl md:col-span-5" style={{ transitionDelay: "0ms" }} data-visible="true">
           <img

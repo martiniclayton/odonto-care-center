@@ -15,9 +15,13 @@ describe("App routing", () => {
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
 
-  it("keeps the existing facial and second treatment pages available", () => {
+  it("keeps the facial, body, and second treatment pages available", () => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
 
+    expect(router.matchRoutes("/tratamentos-faciais").at(-1)?.routeId).toBe("/tratamentos-faciais");
+    expect(router.matchRoutes("/tratamentos-corporais").at(-1)?.routeId).toBe(
+      "/tratamentos-corporais",
+    );
     expect(router.matchRoutes("/harmonizacao-facial").at(-1)?.routeId).toBe("/harmonizacao-facial");
     expect(router.matchRoutes("/dentistica").at(-1)?.routeId).toBe("/dentistica");
   });
