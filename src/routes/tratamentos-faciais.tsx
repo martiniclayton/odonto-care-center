@@ -52,25 +52,25 @@ const protocols = [
 const results = [
   {
     label: "Harmonização facial",
-    title: "Equilíbrio e contorno com naturalidade",
+    title: "Harmonização facial — equilíbrio e contorno",
     image: "/media/tratamentos/harmonizacao-facial.jpg",
     alt: "Imagem ilustrativa de harmonização facial",
   },
   {
     label: "Bioestimuladores de colágeno",
-    title: "Cuidado gradual para a qualidade da pele",
+    title: "Bioestimuladores — estímulo gradual de colágeno",
     image: "/media/tratamentos/bioestimuladores.jpg",
     alt: "Imagem ilustrativa de bioestimuladores de colágeno",
   },
   {
     label: "Ultrassom microfocado",
-    title: "Tecnologia com planejamento individualizado",
+    title: "Ultrassom microfocado — firmeza e definição",
     image: "/media/tratamentos/ultrassom-microfocado.jpg",
     alt: "Imagem ilustrativa de tratamento facial com ultrassom",
   },
   {
     label: "Preenchimento",
-    title: "Proporções que respeitam seus traços",
+    title: "Preenchimento — sustentação e proporções",
     image: "/media/tratamentos/preenchimento.jpg",
     alt: "Imagem ilustrativa de preenchimento facial",
   },
@@ -144,7 +144,7 @@ function FacialTreatmentsPage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Agendar consulta
+            Agendar avaliação
           </a>
         </div>
       </header>
@@ -193,7 +193,7 @@ function FacialTreatmentsPage() {
         </section>
 
         <section id="resultados-faciais" className="border-b border-border">
-          <h2 className="sr-only">Procedimentos faciais</h2>
+          <h2 className="sr-only">Tratamentos faciais em destaque</h2>
           <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-2">
             {results.map((result) => (
               <article
@@ -293,7 +293,8 @@ function FacialTreatmentsPage() {
               </div>
               <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
                 As indicações são definidas após avaliação clínica, considerando o histórico e os
-                objetivos de cada paciente.
+                objetivos de cada paciente. Valores e duração de cada protocolo são informados na
+                avaliação.
               </p>
             </div>
             <div className="grid items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -323,7 +324,7 @@ function FacialTreatmentsPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Saiba mais <span aria-hidden="true">→</span>
+                      Agendar este tratamento <span aria-hidden="true">→</span>
                     </a>
                   </div>
                 </article>
@@ -337,7 +338,7 @@ function FacialTreatmentsPage() {
             <div className="grid items-center gap-8 border border-border bg-background p-7 md:grid-cols-12 md:p-12">
               <div className="md:col-span-5">
                 <p className="text-xs uppercase tracking-[0.16em] text-primary">
-                  Primeira consulta
+                  Primeira avaliação
                 </p>
                 <h2 className="mt-5 font-display text-3xl font-medium leading-tight md:text-4xl">
                   Como funciona a avaliação facial.
@@ -345,12 +346,18 @@ function FacialTreatmentsPage() {
               </div>
               <div className="flex flex-col gap-4 md:col-span-7">
                 <p className="text-base leading-relaxed text-foreground">
-                  Começamos ouvindo o que incomoda você e o que deseja preservar. Em seguida,
-                  realizamos uma análise clínica detalhada da pele, sustentação e dinâmica facial.
+                  Em 3 passos: primeiro ouvimos o que incomoda você e o que deseja preservar;
+                  depois realizamos uma análise clínica detalhada da pele, sustentação e dinâmica
+                  facial; por fim, você recebe um plano por etapas, com valores e número de
+                  sessões.
                 </p>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Você recebe uma recomendação honesta, por etapas e sem pressão — incluindo quando
-                  a melhor conduta é aguardar ou manter apenas cuidados básicos em casa.
+                  A recomendação é honesta e sem pressão — incluindo quando a melhor conduta é
+                  aguardar ou manter apenas cuidados básicos em casa.
+                </p>
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  Duração da avaliação: [a confirmar com a clínica] · Condição: [gratuita ou
+                  paga — a confirmar com a clínica].
                 </p>
               </div>
             </div>
@@ -364,7 +371,7 @@ function FacialTreatmentsPage() {
                 Atendimento com hora marcada
               </p>
               <h2 className="mx-auto mt-5 max-w-[22ch] font-display text-3xl font-medium leading-tight md:text-4xl">
-                Sua naturalidade em primeiro lugar. Sem exageros.
+                Comece pela avaliação do seu rosto.
               </h2>
               <p className="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-muted-foreground">
                 Agende sua avaliação presencial e construa um plano de cuidados pensado
@@ -415,6 +422,9 @@ function FacialTreatmentsPage() {
                 </a>
                 <a className="transition-colors hover:text-primary" href="#primeira-avaliacao">
                   Primeira avaliação
+                </a>
+                <a className="transition-colors hover:text-primary" href="/#duvidas">
+                  Dúvidas frequentes
                 </a>
                 <a className="transition-colors hover:text-primary" href="/#contato">
                   Contato e localização
