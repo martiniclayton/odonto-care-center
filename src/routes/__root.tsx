@@ -82,11 +82,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "NC Odontologia | Cuidado personalizado em São Paulo" },
-      { name: "description", content: "Odontologia humanizada e tratamentos personalizados na Cidade Dutra, São Paulo." },
-      { name: "author", content: "NC Odontologia" },
-      { property: "og:title", content: "NC Odontologia | Cuidado personalizado em São Paulo" },
-      { property: "og:description", content: "Odontologia humanizada e tratamentos personalizados na Cidade Dutra, São Paulo." },
+      { title: "Clínica Cynthia Chayn | Estética facial em Fortaleza" },
+      { name: "description", content: "Estética facial em Fortaleza com foco em melasma, flacidez e qualidade da pele, com avaliação individualizada." },
+      { name: "author", content: "Clínica Cynthia Chayn" },
+      { property: "og:title", content: "Clínica Cynthia Chayn | Estética facial em Fortaleza" },
+      { property: "og:description", content: "Estética facial em Fortaleza com foco em melasma, flacidez e qualidade da pele, com avaliação individualizada." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -139,3 +139,4 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
+
