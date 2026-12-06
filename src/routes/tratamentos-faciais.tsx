@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 const whatsappUrl = (subject: string) =>
-  `https://wa.me/5585999002521?text=${encodeURIComponent(
+  `https://wa.me/5500000000000?text=${encodeURIComponent(
     `Olá! Vim pelo site e quero agendar uma avaliação para conversar sobre ${subject}.`,
   )}`;
 
@@ -78,9 +78,9 @@ const results = [
 
 export const Route = createFileRoute("/tratamentos-faciais")({
   head: () => {
-    const title = "Tratamentos Faciais | Clínica Cynthia Chayn";
+    const title = "Tratamentos Faciais | Clínica Estética";
     const description =
-      "Conheça os tratamentos faciais da Clínica Cynthia Chayn e agende uma avaliação individualizada.";
+      "Conheça os tratamentos faciais da Clínica Estética e agende uma avaliação individualizada.";
     return {
       meta: [
         { title },
@@ -103,7 +103,7 @@ function FacialTreatmentsPage() {
           <a
             className="flex items-baseline gap-2 text-foreground"
             href="/"
-            aria-label="Clínica Cynthia Chayn - início"
+            aria-label="Clínica Estética - início"
           >
             <span className="font-display text-[1.35rem] font-medium leading-none tracking-tight">
               CE
@@ -392,7 +392,7 @@ function FacialTreatmentsPage() {
           <div className="grid gap-10 border-b border-border pb-10 md:grid-cols-12">
             <div className="md:col-span-5">
               <a className="font-display text-2xl font-medium tracking-tight" href="/">
-                Clínica Cynthia Chayn
+                Clínica Estética
               </a>
               <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted-foreground">
                 Estética com naturalidade, cuidado e atenção em cada detalhe.
@@ -425,16 +425,16 @@ function FacialTreatmentsPage() {
               <p className="text-xs uppercase tracking-[0.16em] text-primary">Contato</p>
               <ul className="mt-5 space-y-3 text-sm text-muted-foreground">
                 <li>Estética · Atendimento com hora marcada</li>
-                <li>E-mail: a confirmar com a clínica</li>
-                <li>Rua Coronel Alves Teixeira, 334 — Joaquim Távora, Fortaleza - CE</li>
-                <li>CEP 60130-000 · Instagram: @cynthiachayn_</li>
+                <li>E-mail: contato@clinicaestetica.com.br</li>
+                <li>Rua Exemplo, 123 — Bairro, Cidade - UF</li>
+                <li>CEP 00000-000 · Instagram: @suaclinica</li>
                 <li>Segunda a sexta: 09h–20h</li>
                 <li>Sábado: 09h–17h</li>
               </ul>
             </div>
           </div>
           <p className="mt-8 text-[0.65rem] uppercase tracking-wider text-muted-foreground">
-            © 2026 Clínica Cynthia Chayn. Todos os direitos reservados.
+            © 2026 Clínica Estética. Todos os direitos reservados.
           </p>
         </div>
       </footer>

@@ -1,3 +1,10 @@
+// MODELO GENÉRICO — sem dados de uma clínica específica.
+// Para apresentar o modelo a uma clínica, trocar estes placeholders pelos
+// dados reais da cliente: nome da clínica, nome da profissional, WhatsApp,
+// endereço, CEP, cidade/UF, Instagram, e-mail e horários.
+// (Os dados de exemplo abaixo — "Clínica Estética", (00) 00000-0000,
+// Rua Exemplo, 123, @suaclinica, contato@clinicaestetica.com.br —
+// são apenas exemplos e NÃO pertencem a nenhuma clínica real.)
 import { useEffect, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
@@ -5,8 +12,8 @@ import { TreatmentPanels } from "@/components/treatment-panels";
 
 export const Route = createFileRoute("/")({
   head: () => {
-    const title = "Clínica Cynthia Chayn | Estética facial em Fortaleza";
-    const description = "Estética facial em Fortaleza com foco em melasma, flacidez e qualidade da pele, com avaliação individualizada.";
+    const title = "Clínica Estética | Estética facial e corporal";
+    const description = "Estética facial e corporal, com avaliação individualizada.";
     return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
   },
   staticData: { importedDocument: { html: { "className": "\x73croll-smooth", "lang": "pt-BR" }, body: {  } } },
@@ -39,7 +46,7 @@ function Index() {
                 <h2 className={"mx-auto mt-8 max-w-[24ch] text-[2rem] font-medium leading-[1.12] tracking-tight \x6dd:\x74ext-[\x32.\x39rem]"}>Sua naturalidade em primeiro lugar. Sem exageros.</h2>
                 <p className="mx-auto mt-8 max-w-lg text-sm leading-relaxed text-muted-foreground">Agende uma avaliação e receba uma indicação honesta e planejada para o que realmente faz sentido para você.</p>
                 <a className={"arrow-move mt-12 inline-flex items-center gap-3 rounded-lg \x62g-ink px-8 py-3.5 text-[0.85rem] tracking-[0.01em] text-primary-foreground transition-colors duration-400 \x68over:\x62g-primary"} href="#contato">Agendar minha avaliação<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
-                <p className="eyebrow mt-8 text-muted-foreground">Ou ligue para (85) 99900-2521 — Seg–Sex: 09h–20h · Sáb: 09h–17h</p>
+                <p className="eyebrow mt-8 text-muted-foreground">Ou ligue para (00) 00000-0000 — Seg–Sex: 09h–20h · Sáb: 09h–17h</p>
                 <p className="mx-auto mt-4 max-w-lg text-xs leading-relaxed text-muted-foreground">Condição da avaliação (gratuita ou paga): a confirmar com a clínica.</p>
               </div>
             </div>
@@ -50,7 +57,7 @@ function Index() {
           <div className="mx-auto max-w-[1400px] px-6 md:px-10">
             <div className="grid gap-14 md:grid-cols-12">
               <div className="md:col-span-5">
-                <span className="font-display text-[1.5rem] font-medium tracking-tight text-ink">Clínica Cynthia Chayn</span>
+                <span className="font-display text-[1.5rem] font-medium tracking-tight text-ink">Clínica Estética</span>
                 <p className="mt-6 max-w-xs text-sm leading-relaxed text-muted-foreground">Estética com naturalidade, cuidado e atenção em cada detalhe.</p>
               </div>
               <div className={"md:col-span-3 \x6dd:\x63ol-start-7"}>
@@ -74,9 +81,9 @@ function Index() {
                 <p className="eyebrow text-lilac">Contato</p>
                 <ul className={"mt-6 \x73pace-y-3 text-sm text-muted-foreground"}>
                   <li>Estética · Atendimento com hora marcada</li>
-                  <li>E-mail: a confirmar com a clínica</li>
-                  <li>Rua Coronel Alves Teixeira, 334 — Joaquim Távora, Fortaleza - CE</li>
-                  <li>CEP 60130-000 · Instagram: @cynthiachayn_</li>
+                  <li>E-mail: contato@clinicaestetica.com.br</li>
+                  <li>Rua Exemplo, 123 — Bairro, Cidade - UF</li>
+                  <li>CEP 00000-000 · Instagram: @suaclinica</li>
                 </ul>
                 <ul className={"mt-6 \x73pace-y-1 text-sm text-muted-foreground"}>
                   <li>Segunda a sexta: 09h–20h</li>
@@ -85,7 +92,7 @@ function Index() {
               </div>
             </div>
             <div className={"mt-20 \x62order-t \x62order-border pt-8"}>
-              <p className="eyebrow text-muted-foreground">© 2026 CLÍNICA CYNTHIA CHAYN. TODOS OS DIREITOS RESERVADOS.</p>
+              <p className="eyebrow text-muted-foreground">© 2026 CLÍNICA ESTÉTICA. TODOS OS DIREITOS RESERVADOS.</p>
             </div>
           </div>
         </footer>
@@ -126,8 +133,8 @@ function ImportedHeader() {
     <header className={"fixed \x69nset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 bg-transparent"} data-import-menu-open={menuOpen ? "true" : "false"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"border-b\",\"border-border/50\",\"bg-background/70\",\"shadow-[0_1px_20px_rgb(0_0_0/0.04)]\",\"backdrop-blur-2xl\"],\"removed\":[\"bg-transparent\"],\"threshold\":648},\"mobile\":{\"added\":[\"border-b\",\"border-border/50\",\"bg-background/70\",\"shadow-[0_1px_20px_rgb(0_0_0/0.04)]\",\"backdrop-blur-2xl\"],\"removed\":[\"bg-transparent\"],\"threshold\":633}}"}>
       <div className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-6 md:px-10">
         <a className="flex items-baseline gap-2 transition-colors duration-500 text-background" data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-ink\"],\"removed\":[\"text-background\"],\"threshold\":633}}"} href="#inicio">
-          <span className="font-display text-[1.35rem] font-medium leading-none tracking-[-0.01em]">CC</span>
-          <span className={"eyebrow hidden text-[0.55rem] \x73m:\x62lock \x74ext-background/\x370"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-lilac\"],\"removed\":[\"text-background/70\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-lilac\"],\"removed\":[\"text-background/70\"],\"threshold\":633}}"}>Clínica Cynthia Chayn</span>
+          <span className="font-display text-[1.35rem] font-medium leading-none tracking-[-0.01em]">CE</span>
+          <span className={"eyebrow hidden text-[0.55rem] \x73m:\x62lock \x74ext-background/\x370"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-lilac\"],\"removed\":[\"text-background/70\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-lilac\"],\"removed\":[\"text-background/70\"],\"threshold\":633}}"}>Clínica Estética</span>
         </a>
         <nav className={"hidden items-center gap-9 \x6cg:\x66lex"}>
           <a className={"relative text-[0.82rem] tracking-[0.01em] transition-colors duration-300 \x74ext-background/\x380 hover:text-background"} data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"text-muted-foreground\",\"hover:text-lilac\"],\"removed\":[\"text-background/80\",\"hover:text-background\"],\"threshold\":648},\"mobile\":{\"added\":[\"text-muted-foreground\",\"hover:text-lilac\"],\"removed\":[\"text-background/80\",\"hover:text-background\"],\"threshold\":633}}"} href="#tratamentos">Tratamentos</a>
@@ -147,7 +154,7 @@ function ImportedHeader() {
       </div>
       <div id="mobile-navigation" role="dialog" aria-modal="true" aria-label="Menu de navegação" aria-hidden={!menuOpen} inert={!menuOpen} className={`fixed inset-0 z-50 \x62g-background/\x395 \x62ackdrop-blur-xl transition-opacity duration-400 \x6cg:\x68idden ${menuOpen ? "opacity-100" : "pointer-events-none opacity-0"}`}>
         <div className="flex h-20 items-center justify-between px-6">
-          <span className="font-display text-[1.35rem] font-medium tracking-tight text-ink">Clínica Cynthia Chayn</span>
+          <span className="font-display text-[1.35rem] font-medium tracking-tight text-ink">Clínica Estética</span>
           <button ref={closeButtonRef} className="text-ink" aria-label="Fechar menu" onClick={closeMenu}>
             <svg className="size-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M18 6 6 18" />
@@ -169,9 +176,9 @@ function ImportedHeader() {
 }
 
 const WHATSAPP_URL =
-  "https://wa.me/5585999002521?text=" +
+  "https://wa.me/5500000000000?text=" +
   encodeURIComponent(
-    "Olá! Vim pelo site e quero agendar uma avaliação na Clínica Cynthia Chayn. Pode me passar os horários disponíveis?",
+    "Olá! Vim pelo site e quero agendar uma avaliação. Pode me passar os horários disponíveis?",
   );
 
 function ImportedSectionSeuSorrisoMereceUm() {
@@ -184,10 +191,10 @@ function ImportedSectionSeuSorrisoMereceUm() {
       <div className={"absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/30 to-transparent sm:from-ink/60 sm:via-ink/20 sm:to-transparent"} />
       <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-6 pb-6 sm:pb-24 md:px-10 md:pb-32">
         <div className="max-w-2xl [text-shadow:0_1px_18px_rgba(0,0,0,0.45)]">
-          <p className={"eyebrow text-[0.625rem] text-background/80 sm:text-[0.6875rem]"}>Estética facial · Fortaleza</p>
+          <p className={"eyebrow text-[0.625rem] text-background/80 sm:text-[0.6875rem]"}>Estética facial e corporal</p>
           <h1 className={"mt-7 max-w-[24ch] text-[1.5rem] font-medium leading-[1.12] tracking-[-0.03em] text-background sm:leading-[1.15] sm:text-[2.6rem] md:text-[3.2rem]"}>Rejuvenescimento e saúde da pele, com avaliação individualizada</h1>
           <p className={"mt-7 max-w-lg text-[0.875rem] leading-relaxed text-background/80 sm:text-[0.95rem]"}>
-            Estética facial em Fortaleza com foco em melasma, flacidez e qualidade da pele.
+            Estética facial e corporal, com avaliação individualizada.
           </p>
           <div className="mt-12 flex flex-wrap items-center gap-8">
             <a className="arrow-move glass-light inline-flex items-center gap-3 rounded-lg px-7 py-3.5 text-[0.8rem] tracking-[0.02em] text-background transition-colors duration-400" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar avaliação pelo WhatsApp<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
@@ -215,7 +222,7 @@ function ImportedSectionOCuidadoComeA() {
             <div className={"mt-8 \x73pace-y-5 text-sm leading-relaxed text-muted-foreground"}>
               <p>Acreditamos que um bom atendimento começa ouvindo com atenção. Cada pessoa chega com uma história, expectativas e objetivos próprios — por isso, cada plano é pensado de forma individualizada.</p>
               <p>Em um ambiente acolhedor e organizado, unimos técnica atualizada, cuidado em cada detalhe e transparência para que você se sinta segura desde a primeira conversa.</p>
-              <p>Quem cuida de você é a Dra. Cynthia Chayn, com foco em rejuvenescimento, melasma, flacidez e qualidade da pele. Formação e registro profissional: a confirmar com a clínica.</p>
+              <p>Quem cuida de você é a Dra. [Nome da profissional], com foco em rejuvenescimento, melasma, flacidez e qualidade da pele. Formação e registro profissional: [a preencher com os dados da clínica].</p>
             </div>
           </div>
           <div className="reveal" style={{ transitionDelay: "120ms" }} data-visible="true">
@@ -514,7 +521,8 @@ function ImportedSectionResultados() {
   );
 }
 
-const TREATMENT_WHATSAPP_NUMBER = "5585999002521";
+// PLACEHOLDER — modelo genérico: trocar pelo número real de WhatsApp da clínica (somente dígitos, com DDD e código do país).
+const TREATMENT_WHATSAPP_NUMBER = "5500000000000";
 const treatmentWhatsAppUrl = (treatmentName: string) =>
   `https://wa.me/${TREATMENT_WHATSAPP_NUMBER}?text=${encodeURIComponent(`Olá! Tenho interesse no tratamento ${treatmentName}.`)}`;
 
@@ -721,11 +729,11 @@ function ImportedSectionDuvidasFrequentes() {
   const faqs = [
     {
       question: "Como agendo minha avaliação?",
-      answer: "Pelo WhatsApp (85) 99900-2521: você escolhe o tratamento e o melhor período, e recebe a confirmação por mensagem.",
+      answer: "Pelo WhatsApp (00) 00000-0000: você escolhe o tratamento e o melhor período, e recebe a confirmação por mensagem.",
     },
     {
       question: "Onde fica a clínica?",
-      answer: "Rua Coronel Alves Teixeira, 334 — Joaquim Távora, Fortaleza - CE, CEP 60130-000.",
+      answer: "Rua Exemplo, 123 — Bairro, Cidade - UF, CEP 00000-000.",
     },
     {
       question: "Quais são os horários de atendimento?",
@@ -765,7 +773,8 @@ function ImportedSectionDuvidasFrequentes() {
   );
 }
 
-const CONTACT_WHATSAPP_NUMBER = "5585999002521";
+// PLACEHOLDER — modelo genérico: trocar pelo número real de WhatsApp da clínica (somente dígitos, com DDD e código do país).
+const CONTACT_WHATSAPP_NUMBER = "5500000000000";
 
 function ImportedSectionNossaLocalizaO() {
   return (
@@ -780,23 +789,23 @@ function ImportedSectionNossaLocalizaO() {
             <dl className={"\x62order-t \x62order-border"}>
               <div className={"\x62order-b \x62order-border py-6"}>
                 <dt className="eyebrow text-muted-foreground">Endereço</dt>
-                <dd className="mt-2 text-[0.95rem] text-ink">Rua Coronel Alves Teixeira, 334 — Joaquim Távora, Fortaleza - CE · CEP 60130-000</dd>
+                <dd className="mt-2 text-[0.95rem] text-ink">Rua Exemplo, 123 — Bairro, Cidade - UF · CEP 00000-000</dd>
               </div>
               <div className={"\x62order-b \x62order-border py-6"}>
                 <dt className="eyebrow text-muted-foreground">Referência</dt>
-                <dd className="mt-2 text-[0.95rem] text-ink">Joaquim Távora, Fortaleza - CE</dd>
+                <dd className="mt-2 text-[0.95rem] text-ink">Bairro, Cidade - UF</dd>
               </div>
               <div className={"\x62order-b \x62order-border py-6"}>
                 <dt className="eyebrow text-muted-foreground">Telefone / WhatsApp</dt>
-                <dd className="mt-2 text-[0.95rem] text-ink">(85) 99900-2521</dd>
+                <dd className="mt-2 text-[0.95rem] text-ink">(00) 00000-0000</dd>
               </div>
               <div className={"\x62order-b \x62order-border py-6"}>
                 <dt className="eyebrow text-muted-foreground">E-mail</dt>
-                <dd className="mt-2 text-[0.95rem] text-ink">A confirmar com a clínica</dd>
+                <dd className="mt-2 text-[0.95rem] text-ink">contato@clinicaestetica.com.br</dd>
               </div>
               <div className={"\x62order-b \x62order-border py-6"}>
                 <dt className="eyebrow text-muted-foreground">Instagram</dt>
-                <dd className="mt-2 text-[0.95rem] text-ink"><a className="transition-colors duration-300 hover:text-lilac" href="https://www.instagram.com/cynthiachayn_" target="_blank" rel="noopener noreferrer">@cynthiachayn_</a></dd>
+                <dd className="mt-2 text-[0.95rem] text-ink"><a className="transition-colors duration-300 hover:text-lilac" href="https://www.instagram.com/suaclinica" target="_blank" rel="noopener noreferrer">@suaclinica</a></dd>
               </div>
               <div className={"\x62order-b \x62order-border py-6"}>
                 <dt className="eyebrow text-muted-foreground">Horários</dt>
@@ -810,13 +819,13 @@ function ImportedSectionNossaLocalizaO() {
                     <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
-                  <p className="mt-4 font-display text-lg font-medium tracking-tight text-ink">Joaquim Távora — Fortaleza - CE</p>
-                  <p className="eyebrow mt-2 text-muted-foreground">Joaquim Távora, Fortaleza - CE</p>
+                  <p className="mt-4 font-display text-lg font-medium tracking-tight text-ink">Bairro — Cidade - UF</p>
+                  <p className="eyebrow mt-2 text-muted-foreground">Bairro, Cidade - UF</p>
                 </div>
               </div>
               <div className={"pointer-events-none absolute inset-6 \x62order \x62order-lilac-soft/\x350"} aria-hidden="true" />
             </div>
-            <a className={"arrow-move mt-8 inline-flex items-center gap-3 \x62order-b \x62order-lilac/\x360 pb-2 text-[0.78rem] tracking-wide text-ink"} href="https://maps.google.com/?q=Rua+Coronel+Alves+Teixeira,+334,+Fortaleza+-+CE" rel="noopener noreferrer" target="_blank">Como chegar<svg className="arrow size-4 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+            <a className={"arrow-move mt-8 inline-flex items-center gap-3 \x62order-b \x62order-lilac/\x360 pb-2 text-[0.78rem] tracking-wide text-ink"} href="https://maps.google.com/?q=Rua+Exemplo,+123,+Cidade+-+UF" rel="noopener noreferrer" target="_blank">Como chegar<svg className="arrow size-4 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
           </div>
           <div className={"reveal md:col-span-6 \x6dd:\x63ol-start-7"} style={{ transitionDelay: "100ms" }} data-visible="true">
             <form
