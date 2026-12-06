@@ -1,3 +1,4 @@
 - [x] Add the full-width facial/body section below the concept section without changing the Hero.
-- [ ] Generate and include local silent videos and posters.
+- [x] Generate and include the local silent facial video and poster.
+- [ ] Include the body-care video (blocked: insufficient generation credits; awaiting the user's upload).
 - [ ] Verify desktop/mobile layout, playback, buttons, and unchanged Hero.
