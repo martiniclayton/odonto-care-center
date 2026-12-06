@@ -378,20 +378,53 @@ function ImportedSectionProfissionaisDedicadosAoSeu() {
   );
 }
 
+type TreatmentCategory = "Facial" | "Corporal" | "Bem-estar";
+type TreatmentFilter = "Todos" | TreatmentCategory;
+type Treatment = {
+  title: string;
+  image: string;
+  href: string;
+  description: string;
+  categories: TreatmentCategory[];
+};
+
+const treatmentFilters: TreatmentFilter[] = ["Todos", "Facial", "Corporal", "Bem-estar"];
+
 function ImportedSectionNossosTratamentos() {
+  const [activeCategory, setActiveCategory] = useState<TreatmentFilter>("Todos");
+  const filteredTreatments = activeCategory === "Todos"
+    ? treatments
+    : treatments.filter((treatment) => treatment.categories.includes(activeCategory));
+
   return (
     <section className={"\x62g-offwhite py-28 md:py-36 pb-0 md:pb-0"} id="tratamentos">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className={"grid gap-8 md:grid-cols-12 \x6dd:\x69tems-end"}>
           <div className="reveal md:col-span-7" style={{ transitionDelay: "0ms" }} data-visible="true">
             <p className="eyebrow text-lilac">Especialidades</p>
-            <h2 className={"mt-6 text-[1.9rem] font-medium leading-[1.15] tracking-tight \x6dd:\x74ext-[\x32.\x36rem]"}>Nossos Tratamentos</h2>
+            <h2 className={"mt-6 text-[1.9rem] font-medium leading-[1.15] tracking-tight \x6dd:\x74ext-[\x32.\x36rem]"}>Tratamentos para rosto e corpo</h2>
           </div>
           <div className={"reveal md:col-span-4 \x6dd:\x63ol-start-9"} style={{ transitionDelay: "80ms" }} data-visible="true">
-            <p className="text-sm leading-relaxed text-muted-foreground">Do preventivo ao estético — cuidado completo para o seu sorriso.</p>
+            <p className="text-sm leading-relaxed text-muted-foreground">Protocolos personalizados após avaliação. Filtre por área e toque em um serviço para iniciar o agendamento já com a mensagem pronta.</p>
           </div>
         </div>
-        <TreatmentsCarousel />
+        <div className="mt-10 flex flex-wrap gap-3" role="group" aria-label="Filtrar tratamentos por área">
+          {treatmentFilters.map((category) => {
+            const isActive = activeCategory === category;
+            return (
+              <button
+                key={category}
+                type="button"
+                aria-pressed={isActive}
+                onClick={() => setActiveCategory(category)}
+                className={"rounded-full border px-5 py-2.5 text-[0.8rem] tracking-[0.01em] transition-colors duration-300 " + (isActive ? "border-ink bg-ink text-background" : "border-border bg-transparent text-muted-foreground hover:border-lilac hover:text-lilac")}
+              >
+                {category}
+              </button>
+            );
+          })}
+        </div>
+        <TreatmentsCarousel items={filteredTreatments} />
       </div>
     </section>
   );
@@ -399,21 +432,21 @@ function ImportedSectionNossosTratamentos() {
 
 const TREATMENT_WHATSAPP_URL = "https://wa.me/5585999002521?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Cl%C3%ADnica%20Cynthia%20Chayn.%20Pode%20me%20passar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F";
 
-const treatments = [
-  { title: "Harmonização Facial", image: "harmonizacao-facial", href: "/harmonizacao-facial", description: "Procedimentos cuidadosamente planejados para realçar sua beleza natural, preservando suas características com segurança e resultados harmônicos." },
-  { title: "Luz Intensa Pulsada", image: "luz-intensa-pulsada", href: TREATMENT_WHATSAPP_URL, description: "Com essa tecnologia, podemos tratar rugas finas, rosácea, melanoses solares (manchas de sol), efélides (sardas) e olheiras, com melhora da textura da pele e redução de poros e manchas." },
-  { title: "Fios de PDO", image: "fios-pdo", href: TREATMENT_WHATSAPP_URL, description: "Fios absorvíveis que estimulam o colágeno e auxiliam na sustentação e firmeza em áreas como rosto, pescoço, papada e corpo." },
-  { title: "Ultrassom Microfocado", image: "ultrassom-microfocado", href: TREATMENT_WHATSAPP_URL, description: "Indicado para melhorar o contorno facial e corporal e tratar a flacidez, com efeito de firmeza na pele e nas linhas de expressão." },
-  { title: "Skinbooster", image: "skinbooster", href: TREATMENT_WHATSAPP_URL, description: "Hidratação profunda com ácido hialurônico sem efeito de volume, trazendo viço, elasticidade e suavização de linhas finas." },
-  { title: "Bioestimuladores de colágeno", image: "bioestimuladores", href: TREATMENT_WHATSAPP_URL, description: "Injetáveis que estimulam a produção natural de colágeno para melhorar firmeza, tônus, qualidade e viço da pele." },
-  { title: "Preenchimento", image: "preenchimento", href: TREATMENT_WHATSAPP_URL, description: "Ácido hialurônico para sustentação, reposição de volumes e realce de pontos de luz com naturalidade." },
-  { title: "Tratamentos Capilares (Laser LLLT, Intradermoterapia e MMP)", image: "tratamentos-capilares", href: TREATMENT_WHATSAPP_URL, description: "Protocolos voltados para queda de cabelo, alopecias, fortalecimento dos fios e recuperação capilar." },
+const treatments: Treatment[] = [
+  { title: "Harmonização Facial", image: "harmonizacao-facial", href: "/harmonizacao-facial", description: "Procedimentos cuidadosamente planejados para realçar sua beleza natural, preservando suas características com segurança e resultados harmônicos.", categories: ["Facial"] },
+  { title: "Luz Intensa Pulsada", image: "luz-intensa-pulsada", href: TREATMENT_WHATSAPP_URL, description: "Com essa tecnologia, podemos tratar rugas finas, rosácea, melanoses solares (manchas de sol), efélides (sardas) e olheiras, com melhora da textura da pele e redução de poros e manchas.", categories: ["Facial"] },
+  { title: "Fios de PDO", image: "fios-pdo", href: TREATMENT_WHATSAPP_URL, description: "Fios absorvíveis que estimulam o colágeno e auxiliam na sustentação e firmeza em áreas como rosto, pescoço, papada e corpo.", categories: ["Facial", "Corporal"] },
+  { title: "Ultrassom Microfocado", image: "ultrassom-microfocado", href: TREATMENT_WHATSAPP_URL, description: "Indicado para melhorar o contorno facial e corporal e tratar a flacidez, com efeito de firmeza na pele e nas linhas de expressão.", categories: ["Facial", "Corporal"] },
+  { title: "Skinbooster", image: "skinbooster", href: TREATMENT_WHATSAPP_URL, description: "Hidratação profunda com ácido hialurônico sem efeito de volume, trazendo viço, elasticidade e suavização de linhas finas.", categories: ["Facial"] },
+  { title: "Bioestimuladores de colágeno", image: "bioestimuladores", href: TREATMENT_WHATSAPP_URL, description: "Injetáveis que estimulam a produção natural de colágeno para melhorar firmeza, tônus, qualidade e viço da pele.", categories: ["Facial", "Corporal"] },
+  { title: "Preenchimento", image: "preenchimento", href: TREATMENT_WHATSAPP_URL, description: "Ácido hialurônico para sustentação, reposição de volumes e realce de pontos de luz com naturalidade.", categories: ["Facial"] },
+  { title: "Tratamentos Capilares (Laser LLLT, Intradermoterapia e MMP)", image: "tratamentos-capilares", href: TREATMENT_WHATSAPP_URL, description: "Protocolos voltados para queda de cabelo, alopecias, fortalecimento dos fios e recuperação capilar.", categories: ["Bem-estar"] },
 ];
 
-function TreatmentsCarousel() {
+function TreatmentsCarousel({ items }: { items: Treatment[] }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
-  const [pages, setPages] = useState(treatments.length);
+  const [pages, setPages] = useState(1);
 
   const perView = () => {
     const track = trackRef.current;
@@ -425,12 +458,17 @@ function TreatmentsCarousel() {
   useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
+    track.scrollLeft = 0;
+    setActive(0);
     const update = () => {
       const card = track.firstElementChild as HTMLElement | null;
-      if (!card) return;
-      const step = card.offsetWidth + 1;
-      const count = treatments.length - perView() + 1;
+      const count = Math.max(1, items.length - perView() + 1);
       setPages(count);
+      if (!card) {
+        setActive(0);
+        return;
+      }
+      const step = card.offsetWidth + 1;
       setActive(Math.min(count - 1, Math.round(track.scrollLeft / step)));
     };
     update();
@@ -440,7 +478,7 @@ function TreatmentsCarousel() {
       track.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
     };
-  }, []);
+  }, [items]);
 
   const goTo = (index: number) => {
     const track = trackRef.current;
@@ -462,10 +500,10 @@ function TreatmentsCarousel() {
         <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
       </button>
       <div ref={trackRef} className="flex snap-x snap-mandatory gap-px overflow-x-auto bg-border [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        {treatments.map((t, i) => {
+        {items.map((t, i) => {
           const external = t.href.startsWith("http");
           return (
-            <article key={t.title} className="group flex w-[85%] shrink-0 snap-start flex-col bg-background transition-colors duration-500 hover:bg-lilac-wash sm:w-[calc((100%-1px)/2)] lg:w-[calc((100%-2px)/3)]" aria-label={`${i + 1} de ${treatments.length}`}>
+            <article key={t.title} className="group flex w-[85%] shrink-0 snap-start flex-col bg-background transition-colors duration-500 hover:bg-lilac-wash sm:w-[calc((100%-1px)/2)] lg:w-[calc((100%-2px)/3)]" aria-label={`${i + 1} de ${items.length}`}>
               <div className="aspect-[4/3] overflow-hidden">
                 <img className="size-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" src={`/media/tratamentos/${t.image}.jpg`} alt={t.title} width="960" height="720" loading="lazy" />
               </div>
