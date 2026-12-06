@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
+import { TreatmentPanels } from "@/components/treatment-panels";
 
 export const Route = createFileRoute("/")({
   head: () => {
@@ -22,6 +23,7 @@ function Index() {
         <main>
           <ImportedSectionSeuSorrisoMereceUm />
           <ImportedSectionConceitoAtendimento />
+          <TreatmentPanels whatsappUrl={WHATSAPP_URL} />
           <ImportedSectionOCuidadoComeA />
           <ImportedSectionOQueNosTorna />
           <ImportedSectionProfissionaisDedicadosAoSeu />
