@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Keep the homepage hero video and poster in `public/media` and reference same-origin paths so exported and externally hosted deployments do not depend on Lovable's asset proxy; keep the video audio-free and optimized for progressive playback.
+- Keep the facial/body video section isolated in `TreatmentPanels` with scoped CSS and local, audio-free progressive MP4 media; this preserves imported styles and supports external hosting without asset proxies.
