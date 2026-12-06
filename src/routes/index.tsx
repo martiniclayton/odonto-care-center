@@ -214,7 +214,7 @@ function ImportedSectionConceitoAtendimento() {
   ];
 
   return (
-    <section className="bg-background py-28 md:py-36" id="conceito">
+    <section className="bg-background py-28 md:py-20" id="conceito">
       <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-6 md:grid-cols-12 md:gap-20 md:px-10">
         <div className="reveal md:col-span-6" style={{ transitionDelay: "0ms" }} data-visible="true">
           <div className="relative overflow-hidden rounded-3xl">
