@@ -1,16 +1,7 @@
 import { Button } from "@/components/ui/button";
 import panelsCSS from "./treatment-panels.css?raw";
 
-export function TreatmentPanels({ whatsappUrl }: { whatsappUrl: string }) {
-  const scrollToTreatments = (event: React.MouseEvent<HTMLAnchorElement>) => {
-    const target = document.getElementById("tratamentos");
-    if (!target) return;
-    event.preventDefault();
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const top = target.getBoundingClientRect().top + window.scrollY - 80;
-    window.scrollTo({ top, behavior: reducedMotion ? "instant" : "smooth" });
-  };
-
+export function TreatmentPanels({ facialUrl, bodyUrl }: { facialUrl: string; bodyUrl: string }) {
   return (
     <>
       <style>{panelsCSS}</style>
@@ -20,7 +11,7 @@ export function TreatmentPanels({ whatsappUrl }: { whatsappUrl: string }) {
           <h2 className="treatment-panel-label">FACIAL</h2>
           <div className="treatment-panel-actions">
             <Button asChild variant="outline" className="treatment-panel-cta">
-              <a href="#tratamentos" onClick={scrollToTreatments}>TRATAMENTOS FACIAIS</a>
+              <a href={facialUrl}>TRATAMENTOS FACIAIS</a>
             </Button>
           </div>
         </div>
@@ -29,7 +20,7 @@ export function TreatmentPanels({ whatsappUrl }: { whatsappUrl: string }) {
           <h2 className="treatment-panel-label">CORPORAL</h2>
           <div className="treatment-panel-actions">
             <Button asChild variant="outline" className="treatment-panel-cta">
-              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">TRATAMENTOS CORPORAIS</a>
+              <a href={bodyUrl}>TRATAMENTOS CORPORAIS</a>
             </Button>
           </div>
         </div>
