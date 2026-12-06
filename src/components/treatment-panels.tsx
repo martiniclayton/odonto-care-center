@@ -25,7 +25,7 @@ export function TreatmentPanels({ whatsappUrl }: { whatsappUrl: string }) {
           </div>
         </div>
         <div className="treatment-panel">
-          {/* Add the body-care video here once supplied; generation was blocked by insufficient credits. */}
+          <video src="/media/cuidados-corporais.mp4" poster="/media/cuidados-corporais.jpg" autoPlay loop muted playsInline preload="metadata" aria-hidden="true" tabIndex={-1} />
           <h2 className="treatment-panel-label">CORPORAL</h2>
           <div className="treatment-panel-actions">
             <Button asChild variant="outline" className="treatment-panel-cta">
