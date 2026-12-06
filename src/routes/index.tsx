@@ -24,10 +24,10 @@ function Index() {
           <ImportedSectionSeuSorrisoMereceUm />
           <ImportedSectionConceitoAtendimento />
           <TreatmentPanels whatsappUrl={WHATSAPP_URL} />
+          <ImportedSectionNossosTratamentos />
           <ImportedSectionOCuidadoComeA />
           <ImportedSectionOQueNosTorna />
           <ImportedSectionProfissionaisDedicadosAoSeu />
-          <ImportedSectionNossosTratamentos />
           <ImportedSectionOQueDizemSobre />
           <section className={"relative overflow-hidden \x62g-lilac-wash py-28 md:py-36"}>
             <div className={"pointer-events-none absolute -top-24 -left-16 size-72 \x62order \x62order-lilac-soft/\x360"} aria-hidden="true" />
@@ -263,11 +263,10 @@ function ImportedSectionOCuidadoComeA() {
         <div className={"md:col-span-5 \x6dd:\x63ol-start-8 md:pt-10"}>
           <div className="reveal" style={{ transitionDelay: "0ms" }} data-visible="true">
             <p className="eyebrow text-lilac">Sobre a clínica</p>
-            <h2 className={"mt-6 text-[1.8rem] font-medium leading-[1.18] tracking-tight \x6dd:\x74ext-[\x32.\x34rem]"}>O cuidado começa muito antes do tratamento.</h2>
+            <h2 className={"mt-6 text-[1.8rem] font-medium leading-[1.18] tracking-tight \x6dd:\x74ext-[\x32.\x34rem]"}>Cuidado com técnica, escuta e sem pressa.</h2>
             <div className={"mt-8 \x73pace-y-5 text-sm leading-relaxed text-muted-foreground"}>
-              <p>Na NC Odontologia, acreditamos que um bom tratamento começa ouvindo. Cada paciente chega até nós com uma história, expectativas e necessidades diferentes. Por isso, dedicamos tempo para entender você, esclarecer suas dúvidas e construir um plano de tratamento personalizado.</p>
-              <p>Há mais de 18 anos, unimos experiência, tecnologia e um atendimento verdadeiramente humanizado para oferecer tratamentos seguros, naturais e realizados com excelência em cada detalhe.</p>
-              <p>Nosso compromisso é que você se sinta acolhido, seguro e confiante desde a primeira consulta até a conclusão do seu tratamento.</p>
+              <p>Acreditamos que um bom atendimento começa ouvindo com atenção. Cada pessoa chega com uma história, expectativas e objetivos próprios — por isso, cada plano é pensado de forma individualizada.</p>
+              <p>Em um ambiente acolhedor e organizado, unimos técnica atualizada, cuidado em cada detalhe e transparência para que você se sinta segura desde a primeira conversa.</p>
             </div>
           </div>
           <div className="reveal" style={{ transitionDelay: "120ms" }} data-visible="true">
@@ -276,30 +275,30 @@ function ImportedSectionOCuidadoComeA() {
                 <svg className="mt-0.5 size-4 shrink-0 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M20 6 9 17l-5-5" />
                 </svg>
-                <span className="text-sm text-muted-foreground">Planejamento personalizado para cada paciente.</span>
+                <span className="text-sm text-muted-foreground">Avaliação individualizada antes de indicar qualquer protocolo</span>
               </li>
               <li className={"flex items-start gap-3 \x62order-b \x62order-border py-5"}>
                 <svg className="mt-0.5 size-4 shrink-0 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M20 6 9 17l-5-5" />
                 </svg>
-                <span className="text-sm text-muted-foreground">Equipe especializada e em constante atualização.</span>
+                <span className="text-sm text-muted-foreground">Atendimento com hora marcada, sem espera longa</span>
               </li>
               <li className={"flex items-start gap-3 \x62order-b \x62order-border py-5"}>
                 <svg className="mt-0.5 size-4 shrink-0 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M20 6 9 17l-5-5" />
                 </svg>
-                <span className="text-sm text-muted-foreground">Tecnologia que proporciona mais conforto e precisão.</span>
+                <span className="text-sm text-muted-foreground">Orientações claras de cuidado e acompanhamento</span>
               </li>
               <li className={"flex items-start gap-3 \x62order-b \x62order-border py-5"}>
                 <svg className="mt-0.5 size-4 shrink-0 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M20 6 9 17l-5-5" />
                 </svg>
-                <span className="text-sm text-muted-foreground">Atendimento acolhedor, transparente e focado em você.</span>
+                <span className="text-sm text-muted-foreground">Localização prática e fácil acesso</span>
               </li>
             </ul>
-            <div className="mt-12 flex flex-wrap items-center gap-6">
-              <span className={"eyebrow rounded-lg \x62g-lilac-wash px-4 py-2.5 text-accent-foreground"}>18 anos de confiança</span>
-              <a className={"arrow-move inline-flex items-center gap-3 \x62order-b \x62order-lilac/\x360 pb-2 text-[0.78rem] tracking-wide text-ink"} href="#contato">Agendar minha avaliação<svg className="arrow size-4 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+            <div className="mt-12 flex flex-wrap items-center gap-4">
+              <a className="arrow-move inline-flex items-center gap-3 rounded-lg bg-ink px-8 py-3.5 text-[0.85rem] tracking-[0.01em] text-primary-foreground transition-colors duration-400 hover:bg-primary" href="#contato">Agendar avaliação<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+              <a className="inline-flex items-center rounded-lg border border-border px-6 py-3 text-[0.82rem] tracking-wide text-ink transition-colors duration-300 hover:border-lilac hover:text-lilac" href="#tratamentos">Conhecer tratamentos</a>
             </div>
           </div>
         </div>
@@ -314,31 +313,31 @@ function ImportedSectionOQueNosTorna() {
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="grid gap-8 md:grid-cols-12">
           <div className="reveal md:col-span-6" style={{ transitionDelay: "0ms" }} data-visible="true">
-            <p className="eyebrow text-lilac">Por que nos escolher</p>
-            <h2 className={"mt-6 text-[1.9rem] font-medium leading-[1.15] tracking-tight \x6dd:\x74ext-[\x32.\x36rem]"}>O que nos torna especiais</h2>
+            <p className="eyebrow text-lilac">COMO FUNCIONA</p>
+            <h2 className={"mt-6 text-[1.9rem] font-medium leading-[1.15] tracking-tight \x6dd:\x74ext-[\x32.\x36rem]"}>Em três passos</h2>
           </div>
           <div className={"reveal md:col-span-5 \x6dd:\x63ol-start-8 md:pt-16"} style={{ transitionDelay: "80ms" }} data-visible="true">
-            <p className="text-sm leading-relaxed text-muted-foreground">Mais do que tratar sorrisos, cuidamos de pessoas.</p>
+            <p className="text-sm leading-relaxed text-muted-foreground">Do primeiro contato ao pós-atendimento, tudo pensado para ser simples — inclusive pelo celular.</p>
           </div>
         </div>
         <div className={"mt-20 grid \x62order-t \x62order-border md:mt-28 md:grid-cols-3"}>
           <div className={"reveal group relative \x62order-b \x62order-border px-0 py-12 transition-colors duration-500 \x6dd:\x62order-b-0 \x6dd:\x62order-r md:px-10 md:py-14 \x6dd:\x66irst:\x70l-0 \x6dd:\x6cast:\x62order-r-0"} style={{ transitionDelay: "0ms" }} data-visible="true">
             <div className={"absolute top-12 right-0 h-px w-0 \x62g-lilac transition-all duration-700 \x67roup-hover:\x77-10 md:right-10"} />
             <span className={"font-display text-[1.7rem] font-medium leading-none text-lilac-soft transition-colors duration-500 \x67roup-hover:\x74ext-lilac"}>01</span>
-            <h3 className="mt-10 text-xl font-medium tracking-tight">18 anos de excelência</h3>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Uma trajetória construída com dedicação, confiança e milhares de sorrisos transformados.</p>
+            <h3 className="mt-10 text-xl font-medium tracking-tight">Conversa e avaliação</h3>
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Você chama no WhatsApp, conta o que procura e agendamos uma avaliação para entender sua pele e seus objetivos.</p>
           </div>
           <div className={"reveal group relative \x62order-b \x62order-border px-0 py-12 transition-colors duration-500 \x6dd:\x62order-b-0 \x6dd:\x62order-r md:px-10 md:py-14 \x6dd:\x66irst:\x70l-0 \x6dd:\x6cast:\x62order-r-0"} style={{ transitionDelay: "110ms" }} data-visible="true">
             <div className={"absolute top-12 right-0 h-px w-0 \x62g-lilac transition-all duration-700 \x67roup-hover:\x77-10 md:right-10"} />
             <span className={"font-display text-[1.7rem] font-medium leading-none text-lilac-soft transition-colors duration-500 \x67roup-hover:\x74ext-lilac"}>02</span>
-            <h3 className="mt-10 text-xl font-medium tracking-tight">Naturalidade em cada tratamento</h3>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Cada tratamento é planejado para valorizar seu sorriso e respeitar suas características, com resultados naturais e duradouros.</p>
+            <h3 className="mt-10 text-xl font-medium tracking-tight">Plano sob medida</h3>
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Montamos um protocolo personalizado, com frequência e cuidados indicados para o seu momento — sem pacotes forçados.</p>
           </div>
           <div className={"reveal group relative \x62order-b \x62order-border px-0 py-12 transition-colors duration-500 \x6dd:\x62order-b-0 \x6dd:\x62order-r md:px-10 md:py-14 \x6dd:\x66irst:\x70l-0 \x6dd:\x6cast:\x62order-r-0"} style={{ transitionDelay: "220ms" }} data-visible="true">
             <div className={"absolute top-12 right-0 h-px w-0 \x62g-lilac transition-all duration-700 \x67roup-hover:\x77-10 md:right-10"} />
             <span className={"font-display text-[1.7rem] font-medium leading-none text-lilac-soft transition-colors duration-500 \x67roup-hover:\x74ext-lilac"}>03</span>
-            <h3 className="mt-10 text-xl font-medium tracking-tight">Atendimento humanizado</h3>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Você será acolhido com atenção, transparência e um plano de tratamento pensado para as suas necessidades.</p>
+            <h3 className="mt-10 text-xl font-medium tracking-tight">Sessão e acompanhamento</h3>
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Você faz o tratamento com hora marcada e recebe orientações para manter o resultado em casa.</p>
           </div>
         </div>
       </div>
@@ -533,14 +532,14 @@ function ImportedSectionOQueDizemSobre() {
     <section className="bg-background py-28 md:py-36" id="depoimentos">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="reveal max-w-2xl" style={{ transitionDelay: "0ms" }} data-visible="true">
-          <p className="eyebrow text-lilac">Depoimentos de pacientes</p>
+          <p className="eyebrow text-lilac">DEPOIMENTOS DE PACIENTES</p>
           <h2 className={"mt-6 text-[1.9rem] font-medium leading-[1.15] tracking-tight \x6dd:\x74ext-[\x32.\x36rem]"}>O que dizem sobre nós</h2>
-          <p className="mt-6 text-sm leading-relaxed text-muted-foreground">A satisfação dos nossos pacientes é a nossa maior conquista.</p>
+          <p className="mt-6 text-sm leading-relaxed text-muted-foreground">Relatos de quem já passou pelo atendimento e acompanhou cada etapa com tranquilidade.</p>
         </div>
         <div className="mt-20 grid gap-6 md:grid-cols-12">
           <div className="reveal md:col-span-7" style={{ transitionDelay: "0ms" }} data-visible="true">
             <figure className={"glass-panel h-full \x62order \x62order-border p-10 \x73hadow-soft md:p-14"}>
-              <div className="flex gap-1" aria-label="5 de 5">
+              <div className="flex gap-1" role="img" aria-label="Avaliação: 5 de 5 estrelas">
                 <svg className={"size-3.5 \x66ill-lilac text-lilac"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="0" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                 </svg>
@@ -570,7 +569,7 @@ function ImportedSectionOQueDizemSobre() {
           <div className="grid gap-6 md:col-span-5">
             <div className="reveal" style={{ transitionDelay: "100ms" }} data-visible="true">
               <figure className={"h-full \x62order \x62order-border \x62g-offwhite p-8 transition-colors duration-500 hover:bg-background md:p-10"}>
-                <div className="flex gap-1" aria-label="5 de 5">
+                <div className="flex gap-1" role="img" aria-label="Avaliação: 5 de 5 estrelas">
                   <svg className={"size-3.5 \x66ill-lilac text-lilac"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="0" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                   </svg>
@@ -590,13 +589,16 @@ function ImportedSectionOQueDizemSobre() {
                 <blockquote className="mt-6 text-sm leading-relaxed text-muted-foreground">“Atendimento excelente do início ao fim. A Dra. Mayara explicou cada etapa com muita clareza e paciência.”</blockquote>
                 <figcaption className="mt-8 flex items-center gap-3">
                   <span className={"flex size-9 items-center justify-center rounded-full \x62g-lilac-wash text-[0.65rem] tracking-[0.1em] text-accent-foreground"}>GS</span>
-                  <span className="text-sm text-ink">Gediel Souza Pereira</span>
+                  <span>
+                    <span className="block text-sm text-ink">Gediel Souza Pereira</span>
+                    <span className="eyebrow text-muted-foreground">Paciente</span>
+                  </span>
                 </figcaption>
               </figure>
             </div>
             <div className="reveal" style={{ transitionDelay: "200ms" }} data-visible="true">
               <figure className={"h-full \x62order \x62order-border \x62g-offwhite p-8 transition-colors duration-500 hover:bg-background md:p-10"}>
-                <div className="flex gap-1" aria-label="5 de 5">
+                <div className="flex gap-1" role="img" aria-label="Avaliação: 5 de 5 estrelas">
                   <svg className={"size-3.5 \x66ill-lilac text-lilac"} xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="0" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                   </svg>
@@ -616,7 +618,10 @@ function ImportedSectionOQueDizemSobre() {
                 <blockquote className="mt-6 text-sm leading-relaxed text-muted-foreground">“Profissionalismo e cuidado em cada detalhe. Saí da clínica seguro e muito satisfeito com o resultado.”</blockquote>
                 <figcaption className="mt-8 flex items-center gap-3">
                   <span className={"flex size-9 items-center justify-center rounded-full \x62g-lilac-wash text-[0.65rem] tracking-[0.1em] text-accent-foreground"}>RO</span>
-                  <span className="text-sm text-ink">Ricardo Oliveira</span>
+                  <span>
+                    <span className="block text-sm text-ink">Ricardo Oliveira</span>
+                    <span className="eyebrow text-muted-foreground">Paciente</span>
+                  </span>
                 </figcaption>
               </figure>
             </div>
