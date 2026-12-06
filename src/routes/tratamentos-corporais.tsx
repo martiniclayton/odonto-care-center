@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 const whatsappUrl = (subject: string) =>
-  `https://wa.me/5585999002521?text=${encodeURIComponent(
+  `https://wa.me/5500000000000?text=${encodeURIComponent(
     `Olá! Vim pelo site e quero agendar uma avaliação para conversar sobre ${subject}.`,
   )}`;
 
@@ -17,6 +17,12 @@ const protocols = [
     image: "/media/tratamentos/ultrassom-microfocado.jpg",
     description:
       "Tecnologia não invasiva que pode contribuir para o cuidado com firmeza e contorno corporal.",
+  },
+  {
+    name: "Fios de PDO Corporal",
+    image: "/media/tratamentos/fios-pdo.jpg",
+    description:
+      "Fios absorvíveis que estimulam o colágeno e apoiam a firmeza corporal, conforme avaliação.",
   },
   {
     name: "Drenagem e Modelagem",
@@ -47,27 +53,27 @@ const protocols = [
 const results = [
   {
     label: "Remodelação e firmeza",
-    title: "Contorno corporal e cuidado gradual",
+    title: "Firmeza e contorno corporal",
     image: "/media/cuidados-corporais.jpg",
     alt: "Imagem ilustrativa de tratamento corporal",
   },
   {
     label: "Qualidade da pele e textura",
-    title: "Acompanhamento individualizado",
+    title: "Qualidade da pele e textura",
     image: "/media/tratamentos/ultrassom-microfocado.jpg",
     alt: "Imagem ilustrativa de tecnologia estética",
   },
   {
     label: "Bioestimuladores corporais",
-    title: "Cuidado planejado para cada região",
+    title: "Bioestimuladores corporais — firmeza gradual",
     image: "/media/tratamentos/bioestimuladores.jpg",
     alt: "Imagem ilustrativa de cuidado estético",
   },
   {
     label: "Bem-estar corporal",
-    title: "Atenção individual em cada etapa",
-    image: "/media/tratamentos/tratamentos-capilares.jpg",
-    alt: "Imagem ilustrativa de atendimento estético",
+    title: "Bem-estar e leveza corporal",
+    image: "/media/cuidados-corporais.jpg",
+    alt: "Imagem ilustrativa de cuidado corporal",
   },
 ];
 
@@ -139,7 +145,7 @@ function BodyTreatmentsPage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Agendar consulta
+            Agendar avaliação
           </a>
         </div>
       </header>
@@ -188,7 +194,7 @@ function BodyTreatmentsPage() {
         </section>
 
         <section id="resultados-corporais" className="border-b border-border">
-          <h2 className="sr-only">Abordagens de cuidado corporal</h2>
+          <h2 className="sr-only">Tratamentos corporais em destaque</h2>
           <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-2">
             {results.map((result) => (
               <article
@@ -288,7 +294,7 @@ function BodyTreatmentsPage() {
               </div>
               <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
                 As indicações dependem de avaliação clínica presencial e dos objetivos individuais
-                de cada paciente.
+                de cada paciente. Valores e duração de cada protocolo são informados na avaliação.
               </p>
             </div>
             <div className="grid items-stretch gap-6 sm:grid-cols-2">
@@ -318,7 +324,7 @@ function BodyTreatmentsPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Saiba mais <span aria-hidden="true">→</span>
+                      Agendar este tratamento <span aria-hidden="true">→</span>
                     </a>
                   </div>
                 </article>
@@ -332,7 +338,7 @@ function BodyTreatmentsPage() {
             <div className="grid items-center gap-8 border border-border bg-background p-7 md:grid-cols-12 md:p-12">
               <div className="md:col-span-5">
                 <p className="text-xs uppercase tracking-[0.16em] text-primary">
-                  Primeira consulta
+                  Primeira avaliação
                 </p>
                 <h2 className="mt-5 font-display text-3xl font-medium leading-tight md:text-4xl">
                   Como funciona a avaliação corporal.
@@ -340,12 +346,18 @@ function BodyTreatmentsPage() {
               </div>
               <div className="flex flex-col gap-4 md:col-span-7">
                 <p className="text-base leading-relaxed text-foreground">
-                  Começamos ouvindo seus objetivos, incômodos e rotina. Em seguida, realizamos uma
-                  análise clínica presencial da qualidade da pele, firmeza e áreas de interesse.
+                  Em 3 passos: primeiro ouvimos seus objetivos, incômodos e rotina; depois
+                  realizamos uma análise clínica presencial da qualidade da pele, firmeza e áreas
+                  de interesse; por fim, você recebe um plano por etapas, com valores e número de
+                  sessões.
                 </p>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Você recebe uma orientação honesta, por etapas e sem pressão — definindo apenas o
-                  que faz sentido clínico para o seu momento e para o seu conforto.
+                  A orientação é honesta e sem pressão — definindo apenas o que faz sentido
+                  clínico para o seu momento e para o seu conforto.
+                </p>
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  Duração da avaliação: [a confirmar com a clínica] · Condição: [gratuita ou
+                  paga — a confirmar com a clínica].
                 </p>
               </div>
             </div>
@@ -414,6 +426,9 @@ function BodyTreatmentsPage() {
                 >
                   Primeira avaliação
                 </a>
+                <a className="transition-colors hover:text-primary" href="/#duvidas">
+                  Dúvidas frequentes
+                </a>
                 <a className="transition-colors hover:text-primary" href="/#contato">
                   Contato e localização
                 </a>
@@ -423,19 +438,20 @@ function BodyTreatmentsPage() {
               <p className="text-xs uppercase tracking-[0.16em] text-primary">Contato</p>
               <ul className="mt-5 space-y-3 text-sm text-muted-foreground">
                 <li>Estética · Atendimento com hora marcada</li>
-                <li>contato@clinicaexemplo.com.br</li>
-                <li>Endereço: [rua, número, bairro, cidade - UF]</li>
-                <li>CEP [00000-000] · Referência: [ponto próximo]</li>
-                <li>Segunda a sexta: [horário de atendimento]</li>
-                <li>Sábado: [horário de atendimento]</li>
+                <li>E-mail: contato@clinicaestetica.com.br</li>
+                <li>Rua Exemplo, 123 — Bairro, Cidade - UF</li>
+                <li>CEP 00000-000 · Instagram: @suaclinica</li>
+                <li>Segunda a sexta: 09h–20h</li>
+                <li>Sábado: 09h–17h</li>
               </ul>
             </div>
           </div>
           <p className="mt-8 text-[0.65rem] uppercase tracking-wider text-muted-foreground">
-            © 2026 Clínica de Estética. Todos os direitos reservados.
+            © 2026 Clínica Estética. Todos os direitos reservados.
           </p>
         </div>
       </footer>
     </div>
   );
 }
+
