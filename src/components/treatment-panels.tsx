@@ -9,7 +9,6 @@ export function TreatmentPanels({ whatsappUrl }: { whatsappUrl: string }) {
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const top = target.getBoundingClientRect().top + window.scrollY - 80;
     window.scrollTo({ top, behavior: reducedMotion ? "instant" : "smooth" });
-    window.history.replaceState(null, "", "#tratamentos");
   };
 
   return (
@@ -26,7 +25,7 @@ export function TreatmentPanels({ whatsappUrl }: { whatsappUrl: string }) {
           </div>
         </div>
         <div className="treatment-panel">
-          <video src="/media/cuidados-corporais.mp4" poster="/media/cuidados-corporais.jpg" autoPlay loop muted playsInline preload="metadata" aria-hidden="true" tabIndex={-1} />
+          {/* Add the body-care video here once supplied; generation was blocked by insufficient credits. */}
           <h2 className="treatment-panel-label">CORPORAL</h2>
           <div className="treatment-panel-actions">
             <Button asChild variant="outline" className="treatment-panel-cta">
