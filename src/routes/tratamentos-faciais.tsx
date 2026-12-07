@@ -163,7 +163,7 @@ function FacialTreatmentsPage() {
                 Um cuidado personalizado para a qualidade da pele, firmeza e harmonia — respeitando
                 suas expressões e o ritmo natural de cada fase.
               </p>
-              <div className="mt-9 flex flex-wrap gap-4">
+              <div className="mt-9 flex flex-wrap gap-4 max-md:justify-center">
                 <a
                   className="inline-flex items-center justify-center rounded-lg bg-foreground px-7 py-3.5 text-[0.82rem] text-background transition-colors hover:bg-primary"
                   href={whatsappUrl("tratamentos faciais")}
@@ -221,7 +221,7 @@ function FacialTreatmentsPage() {
               </article>
             ))}
           </div>
-          <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-6 py-6 md:px-10">
+          <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-6 py-6 md:px-10 max-md:justify-center">
             <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
               As imagens são ilustrativas. Indicações e resultados variam conforme cada paciente e
               dependem de avaliação clínica.
@@ -319,7 +319,7 @@ function FacialTreatmentsPage() {
                       </p>
                     </div>
                     <a
-                      className="border-t border-border pt-4 text-sm font-medium text-foreground transition-colors hover:text-primary"
+                      className="border-t border-border pt-4 text-sm font-medium text-foreground transition-colors hover:text-primary max-md:text-center"
                       href={whatsappUrl(protocol.name)}
                       target="_blank"
                       rel="noopener noreferrer"

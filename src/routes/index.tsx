@@ -197,7 +197,7 @@ function ImportedSectionSeuSorrisoMereceUm() {
           <p className={"mt-7 max-w-lg text-[0.875rem] leading-relaxed text-background/80 sm:text-[0.95rem]"}>
             Estética facial e corporal, com avaliação individualizada.
           </p>
-          <div className="mt-12 flex flex-wrap items-center gap-8">
+          <div className="mt-12 flex flex-wrap items-center gap-8 max-md:justify-center">
             <a className="arrow-move glass-light inline-flex items-center gap-3 rounded-lg px-7 py-3.5 text-[0.8rem] tracking-[0.02em] text-background transition-colors duration-400" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar avaliação pelo WhatsApp<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
           </div>
         </div>
@@ -253,7 +253,7 @@ function ImportedSectionOCuidadoComeA() {
                 <span className="text-sm text-muted-foreground">Localização prática e fácil acesso</span>
               </li>
             </ul>
-            <div className="mt-12 flex flex-wrap items-center gap-4">
+            <div className="mt-12 flex flex-wrap items-center gap-4 max-md:justify-center">
               <a className="arrow-move inline-flex items-center gap-3 rounded-lg bg-ink px-8 py-3.5 text-[0.85rem] tracking-[0.01em] text-primary-foreground transition-colors duration-400 hover:bg-primary" href="#contato">Agendar avaliação<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
               <a className="inline-flex items-center rounded-lg border border-border px-6 py-3 text-[0.82rem] tracking-wide text-ink transition-colors duration-300 hover:border-lilac hover:text-lilac" href="#tratamentos">Conhecer tratamentos</a>
             </div>
@@ -293,7 +293,7 @@ function ImportedSectionNossosTratamentos() {
             <p className="text-sm leading-relaxed text-muted-foreground">Protocolos personalizados após avaliação. Filtre por área e toque em um serviço para iniciar o agendamento já com a mensagem pronta.</p>
           </div>
         </div>
-        <div className="mt-10 flex flex-wrap gap-3" role="group" aria-label="Filtrar tratamentos por área">
+        <div className="mt-10 flex flex-wrap gap-3 max-md:justify-center" role="group" aria-label="Filtrar tratamentos por área">
           {treatmentFilters.map((category) => {
             const isActive = activeCategory === category;
             return (
@@ -354,7 +354,7 @@ function ImportedSectionComoFunciona() {
             </li>
           ))}
         </ul>
-        <a className="arrow-move mt-12 inline-flex items-center gap-3 rounded-lg bg-ink px-8 py-3.5 text-[0.85rem] tracking-[0.01em] text-primary-foreground transition-colors duration-400 hover:bg-primary" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar minha avaliação<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+        <a className="arrow-move mt-12 inline-flex max-md:mx-auto max-md:flex max-md:w-max items-center gap-3 rounded-lg bg-ink px-8 py-3.5 text-[0.85rem] tracking-[0.01em] text-primary-foreground transition-colors duration-400 hover:bg-primary" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar minha avaliação<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
       </div>
     </section>
   );
@@ -481,7 +481,7 @@ function TreatmentsCarousel({ items }: { items: Treatment[] }) {
                 <span className="eyebrow text-muted-foreground">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-6 text-[1.2rem] font-medium leading-snug tracking-tight">{t.title}</h3>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{t.description}</p>
-                <a className="eyebrow mt-8 self-start border-b border-lilac/50 pb-1 text-ink transition-colors duration-300 hover:text-lilac" href={treatmentWhatsAppUrl(t.title)} target="_blank" rel="noopener noreferrer">Saiba mais</a>
+                <a className="eyebrow mt-8 self-start max-md:self-center border-b border-lilac/50 pb-1 text-ink transition-colors duration-300 hover:text-lilac" href={treatmentWhatsAppUrl(t.title)} target="_blank" rel="noopener noreferrer">Saiba mais</a>
               </div>
             </article>
           );
@@ -702,7 +702,7 @@ function ImportedSectionNossaLocalizaO() {
               </div>
               <div className={"pointer-events-none absolute inset-6 \x62order \x62order-lilac-soft/\x350"} aria-hidden="true" />
             </div>
-            <a className={"arrow-move mt-8 inline-flex items-center gap-3 \x62order-b \x62order-lilac/\x360 pb-2 text-[0.78rem] tracking-wide text-ink"} href="https://maps.google.com/?q=Rua+Exemplo,+123,+Cidade+-+UF" rel="noopener noreferrer" target="_blank">Como chegar<svg className="arrow size-4 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
+            <a className={"arrow-move mt-8 inline-flex items-center gap-3 \x62order-b \x62order-lilac/\x360 pb-2 text-[0.78rem] tracking-wide text-ink max-md:mx-auto max-md:flex max-md:w-max"} href="https://maps.google.com/?q=Rua+Exemplo,+123,+Cidade+-+UF" rel="noopener noreferrer" target="_blank">Como chegar<svg className="arrow size-4 text-lilac" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
           </div>
           <div className={"reveal md:col-span-6 \x6dd:\x63ol-start-7"} style={{ transitionDelay: "100ms" }} data-visible="true">
             <form
