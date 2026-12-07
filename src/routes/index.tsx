@@ -9,6 +9,7 @@ import { useEffect, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 import { TreatmentPanels } from "@/components/treatment-panels";
+import { BeforeAfterSlider } from "@/components/before-after";
 
 export const Route = createFileRoute("/")({
   head: () => {
@@ -360,152 +361,28 @@ function ImportedSectionComoFunciona() {
 }
 
 function ImportedSectionResultados() {
-  const examples = [
-    { src: "/media/tratamentos/harmonizacao-facial.jpg", alt: "Imagem ilustrativa de estética facial" },
-    { src: "/media/tratamentos/preenchimento.jpg", alt: "Imagem ilustrativa de avaliação estética facial" },
-    { src: "/media/tratamentos/luz-intensa-pulsada.jpg", alt: "Imagem ilustrativa de cuidado estético facial" },
-  ];
-  const galleryRef = useRef<HTMLDivElement>(null);
-  const dragRef = useRef<{ pointerId: number; startX: number; startScrollLeft: number; moved: boolean } | null>(null);
-  const suppressClickRef = useRef(false);
-  const [selectedImage, setSelectedImage] = useState<(typeof examples)[number] | null>(null);
-
-  useEffect(() => {
-    if (!selectedImage) return;
-
-    const previousOverflow = document.body.style.overflow;
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setSelectedImage(null);
-    };
-
-    document.body.style.overflow = "hidden";
-    window.addEventListener("keydown", handleKeyDown);
-    return () => {
-      document.body.style.overflow = previousOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
-    };
-  }, [selectedImage]);
-
-  const scrollGallery = (direction: -1 | 1) => {
-    const gallery = galleryRef.current;
-    if (!gallery) return;
-    gallery.scrollBy({ left: direction * gallery.clientWidth * 0.85, behavior: "smooth" });
-  };
-
   return (
     <section className="bg-background py-28 md:py-36" id="resultados">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="reveal mx-auto max-w-2xl text-center" style={{ transitionDelay: "0ms" }} data-visible="true">
           <p className="eyebrow text-lilac">Antes e depois</p>
           <h2 className="mt-6 text-[1.9rem] font-medium leading-[1.15] tracking-tight md:text-[2.6rem]">Cada resultado começa com uma avaliação.</h2>
-          <p className="mt-6 text-sm leading-relaxed text-muted-foreground">Naturalidade e harmonia começam com uma avaliação individualizada, que respeita seus traços e seus objetivos.</p>
+          <p className="mt-6 text-sm leading-relaxed text-muted-foreground">Naturalidade e harmonia começam com uma avaliação individualizada, que respeita seus traços e seus objetivos. Arraste a alça para comparar o antes e o depois.</p>
         </div>
-        <div className="mt-10 flex justify-end gap-3 md:mt-12" aria-label="Controles da galeria">
-          <button
-            type="button"
-            className="flex size-11 items-center justify-center rounded-full border border-border text-lg text-ink transition-colors hover:border-lilac hover:text-lilac focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lilac"
-            aria-label="Mostrar fotos anteriores"
-            onClick={() => scrollGallery(-1)}
-          >
-            ←
-          </button>
-          <button
-            type="button"
-            className="flex size-11 items-center justify-center rounded-full border border-border text-lg text-ink transition-colors hover:border-lilac hover:text-lilac focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lilac"
-            aria-label="Mostrar próximas fotos"
-            onClick={() => scrollGallery(1)}
-          >
-            →
-          </button>
-        </div>
-        <div
-          ref={galleryRef}
-          className="mt-4 flex cursor-grab gap-6 overflow-x-auto rounded-3xl pb-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lilac active:cursor-grabbing"
-          role="region"
-          aria-label="Galeria horizontal de imagens ilustrativas"
-          tabIndex={0}
-          onPointerDown={(event) => {
-            if (event.pointerType !== "mouse" || !galleryRef.current) return;
-            dragRef.current = {
-              pointerId: event.pointerId,
-              startX: event.clientX,
-              startScrollLeft: galleryRef.current.scrollLeft,
-              moved: false,
-            };
-            event.currentTarget.setPointerCapture(event.pointerId);
-          }}
-          onPointerMove={(event) => {
-            const drag = dragRef.current;
-            if (!drag || drag.pointerId !== event.pointerId || !galleryRef.current) return;
-            const delta = event.clientX - drag.startX;
-            if (Math.abs(delta) > 5) drag.moved = true;
-            if (drag.moved) {
-              event.preventDefault();
-              galleryRef.current.scrollLeft = drag.startScrollLeft - delta;
-            }
-          }}
-          onPointerUp={(event) => {
-            const drag = dragRef.current;
-            if (!drag || drag.pointerId !== event.pointerId) return;
-            suppressClickRef.current = drag.moved;
-            dragRef.current = null;
-            if (suppressClickRef.current) {
-              window.setTimeout(() => {
-                suppressClickRef.current = false;
-              }, 100);
-            }
-          }}
-          onPointerCancel={() => {
-            dragRef.current = null;
-          }}
-        >
-          {examples.map((example) => (
-            <article key={example.src} className="group w-[82vw] shrink-0 overflow-hidden rounded-2xl md:w-[min(65vw,760px)]">
-              <button
-                type="button"
-                className="block w-full cursor-zoom-in rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lilac"
-                aria-label={`Ampliar foto: ${example.alt}`}
-                onClick={() => {
-                  if (suppressClickRef.current) return;
-                  setSelectedImage(example);
-                }}
-              >
-                <img
-                  className="aspect-[16/10] w-full rounded-2xl object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                  src={example.src}
-                  alt={example.alt}
-                  width="960"
-                  height="600"
-                  loading="lazy"
-                />
-              </button>
-            </article>
-          ))}
-        </div>
-        {selectedImage && (
-          <div
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-ink/90 p-5 md:p-10"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Imagem ampliada"
-            onClick={() => setSelectedImage(null)}
-          >
-            <button
-              type="button"
-              className="absolute right-5 top-5 flex size-11 items-center justify-center rounded-full border border-white/40 text-2xl text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              aria-label="Fechar imagem ampliada"
-              onClick={() => setSelectedImage(null)}
-            >
-              ×
-            </button>
-            <img
-              className="max-h-full max-w-full rounded-2xl object-contain"
-              src={selectedImage.src}
-              alt={selectedImage.alt}
-              onClick={(event) => event.stopPropagation()}
-            />
-          </div>
-        )}
+      </div>
+      <div className="ba-panels mt-12 md:mt-16">
+        <BeforeAfterSlider
+          image="/media/tratamentos/harmonizacao-facial.jpg"
+          alt="Imagem ilustrativa de estética facial"
+          caption="Harmonização facial · Foto ilustrativa"
+        />
+        <BeforeAfterSlider
+          image="/media/tratamentos/preenchimento.jpg"
+          alt="Imagem ilustrativa de avaliação estética facial"
+          caption="Preenchimento · Foto ilustrativa"
+        />
+      </div>
+      <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="mt-12 text-center">
           <a className="arrow-move inline-flex items-center gap-3 rounded-lg bg-ink px-8 py-3.5 text-[0.85rem] tracking-[0.01em] text-primary-foreground transition-colors duration-400 hover:bg-primary" href="#contato">
             Agendar avaliação
@@ -514,7 +391,7 @@ function ImportedSectionResultados() {
               <path d="m12 5 7 7-7 7" />
             </svg>
           </a>
-          <p className="mx-auto mt-6 max-w-3xl text-xs leading-relaxed text-muted-foreground">Imagens meramente ilustrativas. Resultados variam de pessoa para pessoa e são avaliados individualmente. Fotos clínicas só serão exibidas com autorização.</p>
+          <p className="mx-auto mt-6 max-w-3xl text-xs leading-relaxed text-muted-foreground">Fotos ilustrativas do modelo. O &ldquo;antes&rdquo; é apenas uma simulação visual para demonstrar o recurso — troque por fotos reais de antes e depois, com autorização. Resultados variam de pessoa para pessoa e são avaliados individualmente.</p>
         </div>
       </div>
     </section>
