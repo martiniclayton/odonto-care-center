@@ -37,7 +37,7 @@ function Index() {
           <ImportedSectionOCuidadoComeA />
           <ImportedSectionOQueDizemSobre />
           <ImportedSectionDuvidasFrequentes />
-          <section className={"relative overflow-hidden \x62g-lilac-wash py-28 md:py-36"}>
+          <section className={"relative overflow-hidden \x62g-lilac-wash py-16 md:py-24"}>
             <div className={"pointer-events-none absolute -top-24 -left-16 size-72 \x62order \x62order-lilac-soft/\x360"} aria-hidden="true" />
             <div className={"pointer-events-none absolute -right-20 bottom-[-6rem] size-96 \x62order \x62order-lilac-soft/\x350"} aria-hidden="true" />
             <div className={"pointer-events-none absolute top-1/2 left-1/2 hidden h-px w-[70%] \x2dtranslate-x-1/\x32 \x62g-lilac-soft/\x360 \x6dd:\x62lock"} aria-hidden="true" />
@@ -190,14 +190,14 @@ function ImportedSectionSeuSorrisoMereceUm() {
       <div className={"absolute inset-0 bg-ink/35 sm:bg-ink/25"} />
       <div className={"absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/55 to-ink/35 sm:from-ink/80 sm:via-ink/30 sm:to-ink/20"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/30 to-transparent sm:from-ink/60 sm:via-ink/20 sm:to-transparent"} />
-      <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col justify-end px-6 pb-6 sm:pb-24 md:px-10 md:pb-32">
-        <div className="max-w-2xl [text-shadow:0_1px_18px_rgba(0,0,0,0.45)]">
+      <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col items-center justify-end px-6 pb-6 text-center sm:pb-24 md:px-10 md:pb-32">
+        <div className="mx-auto max-w-2xl [text-shadow:0_1px_18px_rgba(0,0,0,0.45)]">
           <p className={"eyebrow text-[0.625rem] text-background/80 sm:text-[0.6875rem]"}>Estética facial e corporal</p>
-          <h1 className={"mt-7 max-w-[24ch] text-[1.5rem] font-medium leading-[1.12] tracking-[-0.03em] text-background sm:leading-[1.15] sm:text-[2.6rem] md:text-[3.2rem]"}>Rejuvenescimento e saúde da pele, com avaliação individualizada</h1>
-          <p className={"mt-7 max-w-lg text-[0.875rem] leading-relaxed text-background/80 sm:text-[0.95rem]"}>
+          <h1 className={"mt-7 mx-auto max-w-[24ch] text-[1.5rem] font-medium leading-[1.12] tracking-[-0.03em] text-background sm:leading-[1.15] sm:text-[2.6rem] md:text-[3.2rem]"}>Rejuvenescimento e saúde da pele, com avaliação individualizada</h1>
+          <p className={"mx-auto mt-7 max-w-lg text-[0.875rem] leading-relaxed text-background/80 sm:text-[0.95rem]"}>
             Estética facial e corporal, com avaliação individualizada.
           </p>
-          <div className="mt-12 flex flex-wrap items-center gap-8 max-md:justify-center">
+          <div className="mt-12 flex flex-wrap items-center justify-center gap-8">
             <a className="arrow-move glass-light inline-flex items-center gap-3 rounded-lg px-7 py-3.5 text-[0.8rem] tracking-[0.02em] text-background transition-colors duration-400" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Agendar avaliação pelo WhatsApp<svg className="arrow size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>
           </div>
         </div>
@@ -208,7 +208,7 @@ function ImportedSectionSeuSorrisoMereceUm() {
 
 function ImportedSectionOCuidadoComeA() {
   return (
-    <section className={"\x62g-offwhite py-28 pb-0 md:pb-0 md:py-36"} id="clinica">
+    <section className={"\x62g-offwhite py-16 md:py-24"} id="clinica">
       <div className="mx-auto grid max-w-[1400px] gap-14 px-6 md:grid-cols-12 md:gap-20 md:px-10">
         <div className="reveal md:col-span-6" style={{ transitionDelay: "0ms" }} data-visible="true">
           <div className="relative overflow-hidden">
@@ -282,7 +282,7 @@ function ImportedSectionNossosTratamentos() {
     : treatments.filter((treatment) => treatment.categories.includes(activeCategory));
 
   return (
-    <section className={"\x62g-offwhite py-28 md:py-36 pb-0 md:pb-0"} id="tratamentos">
+    <section className={"\x62g-offwhite py-16 md:py-24"} id="tratamentos">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className={"grid gap-8 md:grid-cols-12 \x6dd:\x69tems-end"}>
           <div className="reveal md:col-span-7" style={{ transitionDelay: "0ms" }} data-visible="true">
@@ -336,7 +336,7 @@ function ImportedSectionComoFunciona() {
   ];
 
   return (
-    <section className="bg-background py-28 md:py-36" id="como-funciona">
+    <section className="bg-background py-16 md:py-24" id="como-funciona">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="reveal max-w-2xl" style={{ transitionDelay: "0ms" }} data-visible="true">
           <p className="eyebrow text-lilac">Como funciona</p>
@@ -362,7 +362,7 @@ function ImportedSectionComoFunciona() {
 
 function ImportedSectionResultados() {
   return (
-    <section className="bg-background py-28 md:py-36" id="resultados">
+    <section className="bg-background py-16 md:py-24" id="resultados">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="reveal mx-auto max-w-2xl text-center" style={{ transitionDelay: "0ms" }} data-visible="true">
           <p className="eyebrow text-lilac">Antes e depois</p>
@@ -499,7 +499,7 @@ function TreatmentsCarousel({ items }: { items: Treatment[] }) {
 // Depoimentos do modelo original (não verificados para esta clínica): a confirmar com a clínica — substituir por depoimentos reais autorizados, com tratamento e data.
 function ImportedSectionOQueDizemSobre() {
   return (
-    <section className="bg-background py-28 md:py-36" id="depoimentos">
+    <section className="bg-background py-16 md:py-24" id="depoimentos">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="reveal max-w-2xl" style={{ transitionDelay: "0ms" }} data-visible="true">
           <p className="eyebrow text-lilac">DEPOIMENTOS DE PACIENTES</p>
@@ -631,7 +631,7 @@ function ImportedSectionDuvidasFrequentes() {
   ];
 
   return (
-    <section className="bg-background py-28 md:py-36" id="duvidas">
+    <section className="bg-background py-16 md:py-24" id="duvidas">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="reveal max-w-2xl" style={{ transitionDelay: "0ms" }} data-visible="true">
           <p className="eyebrow text-lilac">Dúvidas frequentes</p>
@@ -655,7 +655,7 @@ const CONTACT_WHATSAPP_NUMBER = "5500000000000";
 
 function ImportedSectionNossaLocalizaO() {
   return (
-    <section className="bg-background py-28 md:py-36" id="contato">
+    <section className="bg-background py-16 md:py-24" id="contato">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="reveal max-w-2xl" style={{ transitionDelay: "0ms" }} data-visible="true">
           <p className="eyebrow text-lilac">NOSSA LOCALIZAÇÃO</p>
