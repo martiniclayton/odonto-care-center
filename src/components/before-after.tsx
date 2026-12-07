@@ -1,0 +1,96 @@
+import { useCallback, useRef, useState } from "react";
+import beforeAfterCSS from "./before-after.css?raw";
+
+// Comparador deslizante de antes/depois — o mesmo modelo usado nos testes
+// Skinora e Lumen. O "antes" usa a mesma foto com um filtro suave: é apenas
+// uma simulação visual para demonstrar o recurso. Antes de anunciar como
+// resultado real, trocar por fotos reais de antes/depois, com autorização.
+export function BeforeAfterSlider({
+  image,
+  alt,
+  caption,
+}: {
+  image: string;
+  alt: string;
+  caption: string;
+}) {
+  const [position, setPosition] = useState(50);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const draggingRef = useRef(false);
+
+  const updateFromClientX = useCallback((clientX: number) => {
+    const el = containerRef.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const pct = ((clientX - rect.left) / rect.width) * 100;
+    setPosition(Math.min(96, Math.max(4, pct)));
+  }, []);
+
+  const onKeyDown = (event: React.KeyboardEvent) => {
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      setPosition((p) => Math.max(4, p - 5));
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      setPosition((p) => Math.min(96, p + 5));
+    } else if (event.key === "Home") {
+      event.preventDefault();
+      setPosition(4);
+    } else if (event.key === "End") {
+      event.preventDefault();
+      setPosition(96);
+    }
+  };
+
+  return (
+    <>
+      <style>{beforeAfterCSS}</style>
+      <figure className="ba-figure">
+        <div
+          ref={containerRef}
+          className="ba-slider"
+          style={{ "--pos": `${position}%` } as React.CSSProperties}
+          role="slider"
+          aria-label={`Comparador de antes e depois: ${caption}`}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={Math.round(position)}
+          aria-valuetext={`${Math.round(position)} por cento`}
+          tabIndex={0}
+          onKeyDown={onKeyDown}
+          onPointerDown={(event) => {
+            draggingRef.current = true;
+            event.currentTarget.setPointerCapture(event.pointerId);
+            updateFromClientX(event.clientX);
+          }}
+          onPointerMove={(event) => {
+            if (draggingRef.current) updateFromClientX(event.clientX);
+          }}
+          onPointerUp={() => {
+            draggingRef.current = false;
+          }}
+          onPointerCancel={() => {
+            draggingRef.current = false;
+          }}
+        >
+          <div className="ba-layer ba-after">
+            <img src={image} alt={alt} loading="lazy" />
+          </div>
+          <div className="ba-layer ba-before" aria-hidden="true">
+            <img src={image} alt="" loading="lazy" />
+          </div>
+          <span className="ba-label ba-label-before">Antes</span>
+          <span className="ba-label ba-label-after">Depois</span>
+          <span className="ba-line" aria-hidden="true" />
+          <span className="ba-handle" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="m9 6-4 6 4 6" />
+              <path d="m15 6 4 6-4 6" />
+            </svg>
+          </span>
+        </div>
+        <figcaption className="ba-caption">{caption}</figcaption>
+      </figure>
+    </>
+  );
+}
