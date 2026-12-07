@@ -16,7 +16,14 @@ export function BeforeAfterSlider({
 }) {
   const [position, setPosition] = useState(50);
   const containerRef = useRef<HTMLDivElement>(null);
-  const draggingRef = useRef(false);
+  // O arraste só começa depois de confirmar que o gesto é horizontal.
+  // Gesto vertical solta o controle e deixa o navegador rolar a página.
+  const dragStateRef = useRef<{
+    pointerId: number;
+    startX: number;
+    startY: number;
+    active: boolean;
+  } | null>(null);
 
   const updateFromClientX = useCallback((clientX: number) => {
     const el = containerRef.current;
@@ -59,18 +66,42 @@ export function BeforeAfterSlider({
           tabIndex={0}
           onKeyDown={onKeyDown}
           onPointerDown={(event) => {
-            draggingRef.current = true;
+            dragStateRef.current = {
+              pointerId: event.pointerId,
+              startX: event.clientX,
+              startY: event.clientY,
+              active: false,
+            };
             event.currentTarget.setPointerCapture(event.pointerId);
-            updateFromClientX(event.clientX);
           }}
           onPointerMove={(event) => {
-            if (draggingRef.current) updateFromClientX(event.clientX);
+            const drag = dragStateRef.current;
+            if (!drag || drag.pointerId !== event.pointerId) return;
+            const dx = event.clientX - drag.startX;
+            const dy = event.clientY - drag.startY;
+            if (!drag.active) {
+              if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) {
+                drag.active = true;
+              } else if (Math.abs(dy) > 10) {
+                // Gesto vertical: devolve o controle para o navegador rolar.
+                dragStateRef.current = null;
+                try {
+                  event.currentTarget.releasePointerCapture(event.pointerId);
+                } catch {
+                  // Sem captura ativa: nada a soltar.
+                }
+                return;
+              } else {
+                return;
+              }
+            }
+            updateFromClientX(event.clientX);
           }}
           onPointerUp={() => {
-            draggingRef.current = false;
+            dragStateRef.current = null;
           }}
           onPointerCancel={() => {
-            draggingRef.current = false;
+            dragStateRef.current = null;
           }}
         >
           <div className="ba-layer ba-after">

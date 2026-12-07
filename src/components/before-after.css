@@ -25,7 +25,10 @@
   inset: 0;
   overflow: hidden;
   cursor: ew-resize;
-  touch-action: none;
+  /* pan-y: o navegador rola a página no gesto vertical; só o gesto
+     horizontal chega ao slider como pointer events. Com "none" a página
+     travava em cima das fotos no mobile. */
+  touch-action: pan-y;
   user-select: none;
   -webkit-user-select: none;
   background: var(--ink);
